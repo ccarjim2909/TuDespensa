@@ -1,0 +1,150 @@
+:root {
+  --verde-primario: #1C5E3A;
+  --verde-tinte-hover: #E4F1E8;
+  --neutro-superficie: #F1F8F3;
+  --neutro-acento: #161E19;
+  --neutro-borde-campo: #7D897F;
+  --estado-exito: #1E6636;
+  --estado-aviso: #8A4F08;
+  --estado-error: #A42C28;
+  --estado-error-hover: #8C221E;
+  --estado-informacion: #245AA5;
+  --color-primario: var(--verde-primario);
+  --color-primario-tinte-hover: var(--verde-tinte-hover);
+  --color-acento: var(--neutro-acento);
+  --color-superficie: var(--neutro-superficie);
+  --color-borde-campo: var(--neutro-borde-campo);
+  --color-estado-exito: var(--estado-exito);
+  --color-estado-aviso: var(--estado-aviso);
+  --color-estado-error: var(--estado-error);
+  --color-estado-error-hover: var(--estado-error-hover);
+  --color-estado-informacion: var(--estado-informacion);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --verde-primario: #86C99F;
+    --verde-tinte-hover: #293E31;
+    --neutro-superficie: #161E19;
+    --neutro-acento: #FFFFFF;
+    --neutro-borde-campo: #6F7D73;
+    --estado-exito: #82D39A;
+    --estado-aviso: #F5C466;
+    --estado-error: #F0A29E;
+    --estado-error-hover: #F9B8B1;
+    --estado-informacion: #91B9F0;
+  }
+}
+:root {
+  --borde-secundario: 1px;
+  --borde-foco: 2px;
+  --borde-deshabilitado: 1px;
+  --radio-checkbox: 4px;
+  --radio-boton: 8px;
+  --radio-campo: 8px;
+  --radio-radio-control: 10px;
+  --radio-switch: 12px;
+  --radio-producto-imagen: 12px;
+  --radio-tarjeta: 16px;
+  --radio-escaner-captura: 36px;
+  --espaciado-boton-separacion: 8px;
+  --espaciado-boton-pequeno: 12px;
+  --espaciado-boton-mediano: 16px;
+  --espaciado-boton-grande: 24px;
+  --medida-alto-boton-pequeno: 32px;
+  --medida-alto-boton-mediano: 40px;
+  --medida-alto-boton-grande: 48px;
+  --medida-alto-campo: 48px;
+  --espaciado-campo-padding: 16px;
+  --espaciado-campo-separacion: 8px;
+  --espaciado-pantalla-seccion: 24px;
+  --espaciado-pantalla-margen-escritorio: 64px;
+  --medida-navegacion-cabecera-movil: 72px;
+  --medida-navegacion-cabecera-escritorio: 80px;
+  --medida-navegacion-inferior: 72px;
+  --medida-producto-imagen: 120px;
+  --espaciado-producto-cuadricula: 16px;
+  --medida-receta-ilustracion: 88px;
+  --espaciado-receta-tarjetas: 16px;
+  --medida-escaner-marco: 280px;
+  --medida-escaner-captura: 72px;
+}
+
+:root {
+  --fuente-destacado: 'IBM Plex Serif', Georgia, serif;
+  --fuente-interfaz: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --peso-regular: 400;
+  --peso-medio: 500;
+  --peso-negrita: 700;
+  --tamano-cuerpo: 0.75rem;
+  --tamano-encabezado-2: 1rem;
+  --tamano-encabezado-1: 1.25rem;
+  --tamano-destacado: 1.5rem;
+  --interlineado-cuerpo: 1rem;
+  --interlineado-encabezado-2: 1.5rem;
+  --interlineado-encabezado-1: 1.75rem;
+  --interlineado-destacado: 2rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-superficie);
+  color: var(--color-acento);
+  font-family: var(--fuente-interfaz);
+  font-size: var(--tamano-cuerpo);
+  line-height: var(--interlineado-cuerpo);
+}
+
+h1 {
+  font-family: var(--fuente-destacado);
+  font-size: var(--tamano-destacado);
+  font-weight: var(--peso-negrita);
+  line-height: var(--interlineado-destacado);
+}
+
+h2 {
+  font-size: var(--tamano-encabezado-1);
+  font-weight: var(--peso-medio);
+  line-height: var(--interlineado-encabezado-1);
+}
+
+h3 {
+  font-size: var(--tamano-encabezado-2);
+  font-weight: var(--peso-medio);
+  line-height: var(--interlineado-encabezado-2);
+}
+
+a {
+  text-decoration: none;
+}
+
+.o-contenedor {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: var(--espaciado-pantalla-seccion);
+  padding-block: var(--espaciado-pantalla-seccion);
+}
+@media (min-width: 768px) {
+  .o-contenedor {
+    padding-inline: var(--espaciado-pantalla-margen-escritorio);
+  }
+}
+
+.o-cuadricula {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--espaciado-producto-cuadricula);
+}
+@media (min-width: 768px) {
+  .o-cuadricula {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+}
+
+/*# sourceMappingURL=main.css.map */
