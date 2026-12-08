@@ -128,12 +128,9 @@
   }
 
   // Variante simple (sin navegación, solo marca)
+  // Comparte el mismo padding-inline, max-width y alineación izquierda que .cabecera
+  // (ambas usan .o-contenedor en el HTML)
   &.cabecera--simple {
     justify-content: flex-start;
-    padding: 0;
-
-    &__marca {
-      margin-inline: 0;
-    }
   }
 }

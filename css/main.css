@@ -331,10 +331,6 @@ a {
 }
 .cabecera.cabecera--simple {
   justify-content: flex-start;
-  padding: 0;
-}
-.cabecera.cabecera--simple__marca {
-  margin-inline: 0;
 }
 
 .nav-inferior {
@@ -470,6 +466,7 @@ a {
   border: var(--borde-secundario) solid var(--color-borde-campo);
   border-radius: var(--radio-tarjeta);
   height: 100%;
+  width: 100%;
   text-decoration: none;
   transition: all 0.2s ease;
 }
@@ -482,6 +479,9 @@ a {
   outline-offset: 2px;
 }
 .tarjeta-seccion__enlace {
+  width: 100%;
+  min-height: 112px;
+  padding: 24px;
   display: flex;
   align-items: center;
   gap: 16px;
@@ -543,6 +543,7 @@ a {
   border: var(--borde-secundario) solid var(--color-borde-campo);
   border-radius: var(--radio-tarjeta);
   height: 100%;
+  width: 100%;
   align-items: flex-start;
 }
 .tarjeta-alimento__imagen {
@@ -1040,6 +1041,7 @@ a {
 }
 .o-cuadricula-secciones__item {
   display: flex;
+  width: 100%;
 }
 @media (min-width: 768px) {
   .o-cuadricula-secciones {

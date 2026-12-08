@@ -91,6 +91,7 @@
   border: var(--borde-secundario) solid var(--color-borde-campo);
   border-radius: var(--radio-tarjeta);
   height: 100%;
+  width: 100%;
   text-decoration: none;
   transition: all 0.2s ease;
 
@@ -105,6 +106,9 @@
   }
 
   &__enlace {
+    width: 100%;
+    min-height: 112px;
+    padding: 24px;
     display: flex;
     align-items: center;
     gap: 16px;
@@ -176,6 +180,7 @@
   border: var(--borde-secundario) solid var(--color-borde-campo);
   border-radius: var(--radio-tarjeta);
   height: 100%;
+  width: 100%;
   align-items: flex-start;
 
   &__imagen {
