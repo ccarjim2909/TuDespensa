@@ -10,3 +10,14 @@
 
 @use 'objects/contenedor';
 @use 'objects/cuadricula';
+
+@use 'components/botones';
+@use 'components/cabecera';
+@use 'components/nav-inferior';
+@use 'components/tarjetas';
+@use 'components/formularios';
+@use 'components/pestanas';
+@use 'components/autenticacion';
+@use 'components/secciones';
+@use 'components/listas';
+@use 'components/acciones';

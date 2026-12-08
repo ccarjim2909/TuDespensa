@@ -1,0 +1,105 @@
+@use '../tools/mixins' as *;
+
+// Componente: Botón
+// Block: .boton
+// Modificadores: --primario, --secundario, --terciario, --oscuro
+// Tamaños: --pequeno, --mediano, --grande
+// Estados: hover, focus, deshabilitado
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espaciado-boton-separacion);
+  border: none;
+  border-radius: var(--radio-boton);
+  font-family: var(--fuente-interfaz);
+  font-weight: var(--peso-medio);
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:disabled,
+  &.boton--deshabilitado {
+    cursor: not-allowed;
+    opacity: 0.64;
+  }
+
+  // Tamaño pequeño
+  &.boton--pequeno {
+    padding: 0 var(--espaciado-boton-pequeno);
+    height: var(--medida-alto-boton-pequeno);
+    font-size: var(--tamano-cuerpo);
+    line-height: var(--interlineado-cuerpo);
+  }
+
+  // Tamaño mediano
+  &.boton--mediano {
+    padding: 0 var(--espaciado-boton-mediano);
+    height: var(--medida-alto-boton-mediano);
+    font-size: var(--tamano-encabezado-2);
+    line-height: var(--interlineado-encabezado-2);
+  }
+
+  // Tamaño grande
+  &.boton--grande {
+    padding: 0 var(--espaciado-boton-grande);
+    height: var(--medida-alto-boton-grande);
+    font-size: var(--tamano-encabezado-1);
+    line-height: var(--interlineado-encabezado-1);
+  }
+
+  // Variante primaria (relleno verde)
+  &.boton--primario,
+  &.boton--oscuro {
+    background-color: var(--color-primario);
+    color: var(--neutro-superficie);
+
+    &:hover:not(:disabled):not(.boton--deshabilitado) {
+      background-color: var(--color-acento);
+    }
+
+    &:focus-visible {
+      outline: var(--borde-foco) solid var(--color-primario);
+      outline-offset: 2px;
+    }
+  }
+
+  // Variante secundaria (contorno verde)
+  &.boton--secundario {
+    background-color: transparent;
+    border: var(--borde-secundario) solid var(--color-primario);
+    color: var(--color-primario);
+
+    &:hover:not(:disabled):not(.boton--deshabilitado) {
+      background-color: var(--color-primario-tinte-hover);
+    }
+
+    &:focus-visible {
+      outline: var(--borde-foco) solid var(--color-primario);
+      outline-offset: 2px;
+    }
+  }
+
+  // Estados deshabilitado
+  &.boton--deshabilitado,
+  &:disabled {
+    &.boton--primario,
+    &.boton--oscuro {
+      background-color: var(--neutro-superficie);
+      color: var(--neutro-borde-campo);
+    }
+
+    &.boton--secundario {
+      background-color: transparent;
+      border-color: var(--color-estado-error-hover);
+      color: var(--neutro-borde-campo);
+    }
+  }
+
+  @include escritorio {
+    &:hover:not(:disabled):not(.boton--deshabilitado) {
+      transform: translateY(-1px);
+    }
+  }
+}

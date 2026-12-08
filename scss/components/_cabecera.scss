@@ -1,0 +1,139 @@
+@use '../tools/mixins' as *;
+
+// Componente: Cabecera
+// Block: .cabecera
+// Elementos: __menu-btn, __titulo-movil, __marca, __nav, __lista, __item, __enlace, __enlace--activo, __accion
+// Modificador: --simple
+
+.cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--medida-navegacion-cabecera-movil);
+  background-color: var(--color-superficie);
+  border-bottom: var(--borde-secundario) solid var(--color-borde-campo);
+
+  @include escritorio {
+    height: var(--medida-navegacion-cabecera-escritorio);
+  }
+
+  // Botón menú (móvil)
+  &__menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background: none;
+    border: none;
+    border-radius: var(--radio-boton);
+    cursor: pointer;
+    color: var(--color-acento);
+
+    &:hover {
+      background-color: var(--color-primario-tinte-hover);
+    }
+
+    &:focus-visible {
+      outline: var(--borde-foco) solid var(--color-primario);
+      outline-offset: 2px;
+    }
+
+    span {
+      font-family: var(--fuente-interfaz);
+      font-weight: var(--peso-negrita);
+      font-size: var(--tamano-destacado);
+      line-height: var(--interlineado-destacado);
+    }
+
+    @include escritorio {
+      display: none;
+    }
+  }
+
+  // Título móvil
+  &__titulo-movil {
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-medio);
+    font-size: var(--tamano-encabezado-2);
+    line-height: var(--interlineado-encabezado-2);
+    color: var(--color-acento);
+    display: none;
+
+    @include escritorio {
+      display: none;
+    }
+  }
+
+  // Marca (alineada a la izquierda, nunca centrada)
+  &__marca {
+    font-family: var(--fuente-destacado);
+    font-weight: var(--peso-negrita);
+    font-size: var(--tamano-destacado);
+    line-height: var(--interlineado-destacado);
+    color: var(--color-acento);
+  }
+
+  // Navegación principal (empujada a la derecha en escritorio)
+  &__nav {
+    display: none;
+    gap: var(--espaciado-boton-separacion);
+
+    @include escritorio {
+      display: block;
+      margin-left: auto;
+    }
+  }
+
+  &__lista {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+  }
+
+  &__enlace {
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-medio);
+    font-size: var(--tamano-encabezado-2);
+    line-height: var(--interlineado-encabezado-2);
+    color: var(--color-acento);
+    opacity: 0.72;
+    padding: 8px 0;
+
+    &:hover {
+      opacity: 1;
+    }
+
+    @include escritorio {
+      font-size: var(--tamano-encabezado-1);
+      line-height: var(--interlineado-encabezado-1);
+    }
+  }
+
+  &__enlace--activo {
+    color: var(--color-primario);
+    opacity: 1;
+  }
+
+  // Acción (botón de acceso) — gap 24px con el nav
+  &__accion {
+    margin-left: 24px;
+  }
+
+  // Variante simple (sin navegación, solo marca)
+  &.cabecera--simple {
+    justify-content: flex-start;
+    padding: 0;
+
+    &__marca {
+      margin-inline: 0;
+    }
+  }
+}

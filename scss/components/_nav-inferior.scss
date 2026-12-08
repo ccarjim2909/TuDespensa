@@ -1,0 +1,68 @@
+@use '../tools/mixins' as *;
+
+// Componente: Navegación inferior
+// Block: .nav-inferior
+// Elementos: __lista, __item, __enlace, __enlace--activo
+
+.nav-inferior {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: var(--medida-navegacion-inferior);
+  background-color: var(--color-superficie);
+  border-top: var(--borde-secundario) solid var(--color-borde-campo);
+  z-index: 100;
+
+  &__lista {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+  }
+
+  &__enlace {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-medio);
+    font-size: var(--tamano-cuerpo);
+    line-height: var(--interlineado-cuerpo);
+    color: var(--color-acento);
+    opacity: 0.72;
+    height: 100%;
+    padding: 8px 0;
+
+    &:hover {
+      opacity: 1;
+      color: var(--color-primario);
+    }
+
+    &:focus-visible {
+      outline: var(--borde-foco) solid var(--color-primario);
+      outline-offset: 2px;
+    }
+  }
+
+  &__enlace--activo {
+    color: var(--color-primario);
+    opacity: 1;
+  }
+
+  @include escritorio {
+    display: none;
+  }
+}

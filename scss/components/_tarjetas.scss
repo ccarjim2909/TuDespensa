@@ -1,0 +1,327 @@
+@use '../tools/mixins' as *;
+
+// Componente: Tarjetas
+// Blocks: .tarjeta-destacada, .tarjeta-seccion, .tarjeta-alimento, .tarjeta-receta, .tarjeta-auth
+
+// ==========================================
+// Tarjeta destacada (index.html)
+// ==========================================
+.tarjeta-destacada {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 24px;
+  background-color: var(--color-primario);
+  border-radius: var(--radio-tarjeta);
+  color: var(--neutro-superficie);
+
+  &__contenido {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+  }
+
+  &__titulo {
+    font-family: var(--fuente-destacado);
+    font-weight: var(--peso-negrita);
+    font-size: var(--tamano-destacado);
+    line-height: var(--interlineado-destacado);
+    color: var(--neutro-superficie);
+    margin: 0;
+  }
+
+  &__descripcion {
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-regular);
+    font-size: var(--tamano-encabezado-2);
+    line-height: var(--interlineado-encabezado-2);
+    color: var(--neutro-superficie);
+    opacity: 0.92;
+    margin: 0;
+  }
+
+  &__boton {
+    align-self: flex-start;
+    width: fit-content;
+
+    &.boton--oscuro {
+      background-color: var(--color-superficie);
+      color: var(--color-acento);
+
+      &:hover {
+        background-color: var(--color-acento);
+        color: var(--color-primario);
+      }
+    }
+  }
+
+  &__icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    background-color: var(--color-primario-tinte-hover);
+    border-radius: var(--radio-escaner-captura);
+    flex-shrink: 0;
+
+    img {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  @include escritorio {
+    padding: 32px 40px;
+  }
+}
+
+// ==========================================
+// Tarjeta sección (index.html)
+// ==========================================
+.tarjeta-seccion {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background-color: var(--color-superficie);
+  border: var(--borde-secundario) solid var(--color-borde-campo);
+  border-radius: var(--radio-tarjeta);
+  height: 100%;
+  text-decoration: none;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: var(--color-primario);
+    background-color: var(--color-primario-tinte-hover);
+  }
+
+  &:focus-visible {
+    outline: var(--borde-foco) solid var(--color-primario);
+    outline-offset: 2px;
+  }
+
+  &__enlace {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  &__texto {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+
+  &__flecha {
+    margin-left: auto;
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-negrita);
+    font-size: var(--tamano-encabezado-2);
+    line-height: var(--interlineado-encabezado-2);
+    color: var(--color-acento);
+  }
+
+  &__icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background-color: var(--color-primario-tinte-hover);
+    border-radius: var(--radio-producto-imagen);
+
+    img {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__titulo {
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-medio);
+    font-size: var(--tamano-encabezado-2);
+    line-height: var(--interlineado-encabezado-2);
+    color: var(--color-acento);
+    margin: 0;
+  }
+
+  &__subtitulo {
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-regular);
+    font-size: var(--tamano-cuerpo);
+    line-height: var(--interlineado-cuerpo);
+    color: var(--color-acento);
+    opacity: 0.72;
+    margin: 0;
+  }
+}
+
+// ==========================================
+// Tarjeta alimento (inventario.html)
+// ==========================================
+.tarjeta-alimento {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background-color: var(--color-superficie);
+  border: var(--borde-secundario) solid var(--color-borde-campo);
+  border-radius: var(--radio-tarjeta);
+  height: 100%;
+  align-items: flex-start;
+
+  &__imagen {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: var(--medida-producto-imagen);
+    background-color: var(--color-primario-tinte-hover);
+    border-radius: var(--radio-producto-imagen);
+    margin: 0;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__nombre {
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-medio);
+    font-size: var(--tamano-encabezado-2);
+    line-height: var(--interlineado-encabezado-2);
+    color: var(--color-acento);
+    margin: 0;
+  }
+
+  &__eliminar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    min-height: auto;
+    background: none;
+    border: none;
+    border-radius: 0;
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-medio);
+    font-size: var(--tamano-cuerpo);
+    line-height: var(--interlineado-cuerpo);
+    color: var(--color-primario);
+    cursor: pointer;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: var(--color-acento);
+    }
+
+    &:focus-visible {
+      outline: var(--borde-foco) solid var(--color-primario);
+      outline-offset: 2px;
+    }
+  }
+}
+
+// ==========================================
+// Tarjeta receta (recetas.html)
+// ==========================================
+.tarjeta-receta {
+  display: flex;
+  gap: 16px;
+  padding: 12px;
+  background-color: var(--color-superficie);
+  border: var(--borde-secundario) solid var(--color-borde-campo);
+  border-radius: var(--radio-tarjeta);
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: var(--color-primario);
+    background-color: var(--color-primario-tinte-hover);
+  }
+
+  &:focus-visible {
+    outline: var(--borde-foco) solid var(--color-primario);
+    outline-offset: 2px;
+  }
+
+  &__ilustracion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--medida-receta-ilustracion);
+    height: var(--medida-receta-ilustracion);
+    background-color: var(--color-primario-tinte-hover);
+    border-radius: var(--radio-producto-imagen);
+    flex-shrink: 0;
+    margin: 0;
+
+    img {
+      width: 88px;
+      height: 88px;
+      object-fit: cover;
+    }
+  }
+
+  &__contenido {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+  }
+
+  &__titulo {
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-medio);
+    font-size: var(--tamano-encabezado-2);
+    line-height: var(--interlineado-encabezado-2);
+    color: var(--color-acento);
+    margin: 0;
+  }
+
+  &__meta {
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-regular);
+    font-size: var(--tamano-cuerpo);
+    line-height: var(--interlineado-cuerpo);
+    color: var(--color-acento);
+    opacity: 0.72;
+    margin: 0;
+  }
+
+  &__ingredientes {
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-regular);
+    font-size: var(--tamano-cuerpo);
+    line-height: var(--interlineado-cuerpo);
+    color: var(--color-acento);
+    margin: 0;
+  }
+}
+
+// ==========================================
+// Tarjeta auth (acceso.html, registro.html)
+// ==========================================
+.tarjeta-auth {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+  background-color: var(--color-superficie);
+  border: var(--borde-secundario) solid var(--color-borde-campo);
+  border-radius: var(--radio-tarjeta);
+  width: 100%;
+}

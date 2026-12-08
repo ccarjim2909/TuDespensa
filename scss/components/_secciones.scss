@@ -1,0 +1,162 @@
+@use '../tools/mixins' as *;
+
+// Componente: Secciones de página
+// Blocks: .inventario-cabecera, .recetas-cabecera, .recetas-propuestas, .aviso-stock, .inventario-stock, .seccion-inicio
+
+// ==========================================
+// Cabecera de inventario (inventario.html)
+// ==========================================
+.inventario-cabecera {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+
+  &__titulo {
+    font-family: var(--fuente-destacado);
+    font-weight: var(--peso-negrita);
+    font-size: var(--tamano-destacado);
+    line-height: var(--interlineado-destacado);
+    color: var(--color-acento);
+    margin: 0;
+  }
+}
+
+// ==========================================
+// Cabecera de recetas (recetas.html)
+// ==========================================
+.recetas-cabecera {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+
+  &__titulo {
+    font-family: var(--fuente-destacado);
+    font-weight: var(--peso-negrita);
+    font-size: var(--tamano-destacado);
+    line-height: var(--interlineado-destacado);
+    color: var(--color-acento);
+    margin: 0;
+  }
+}
+
+// ==========================================
+// Aviso stock (recetas.html)
+// ==========================================
+.aviso-stock {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background-color: var(--color-primario-tinte-hover);
+  border-radius: var(--radio-tarjeta);
+
+  &__icono {
+    flex-shrink: 0;
+
+    img {
+      width: 48px;
+      height: 48px;
+    }
+  }
+
+  &__texto {
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-regular);
+    font-size: var(--tamano-cuerpo);
+    line-height: var(--interlineado-cuerpo);
+    color: var(--color-acento);
+    margin: 0;
+  }
+}
+
+// ==========================================
+// Cabecera de propuestas recetas (recetas.html)
+// ==========================================
+.recetas-propuestas {
+  margin-bottom: 24px;
+
+  &__cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  &__titulo {
+    font-family: var(--fuente-destacado);
+    font-weight: var(--peso-negrita);
+    font-size: var(--tamano-destacado);
+    line-height: var(--interlineado-destacado);
+    color: var(--color-acento);
+    margin: 0;
+  }
+
+  &__contador {
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-regular);
+    font-size: var(--tamano-cuerpo);
+    line-height: var(--interlineado-cuerpo);
+    color: var(--color-acento);
+    opacity: 0.72;
+    margin: 0;
+  }
+}
+
+// ==========================================
+// Stock de inventario (inventario.html)
+// ==========================================
+.inventario-stock {
+  margin-bottom: 24px;
+
+  &__cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  &__titulo {
+    font-family: var(--fuente-destacado);
+    font-weight: var(--peso-negrita);
+    font-size: var(--tamano-destacado);
+    line-height: var(--interlineado-destacado);
+    color: var(--color-acento);
+    margin: 0;
+  }
+
+  &__contador {
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-regular);
+    font-size: var(--tamano-cuerpo);
+    line-height: var(--interlineado-cuerpo);
+    color: var(--color-acento);
+    opacity: 0.72;
+    margin: 0;
+  }
+}
+
+// ==========================================
+// Sección inicio (index.html)
+// ==========================================
+.seccion-inicio {
+  margin-top: 48px;
+
+  &__titulo {
+    font-family: var(--fuente-destacado);
+    font-weight: var(--peso-negrita);
+    font-size: var(--tamano-destacado);
+    line-height: var(--interlineado-destacado);
+    color: var(--color-acento);
+    margin: 0 0 24px 0;
+  }
+
+  @include escritorio {
+    margin-top: 64px;
+
+    &__titulo {
+      margin-bottom: 32px;
+    }
+  }
+}

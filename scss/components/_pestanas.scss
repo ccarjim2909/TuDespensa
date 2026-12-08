@@ -1,0 +1,60 @@
+@use '../tools/mixins' as *;
+
+// Componente: Pestañas
+// Block: .pestanas
+// Elementos: __enlace, __enlace--activo
+
+.pestanas {
+  display: flex;
+  gap: 4px;
+  background-color: var(--color-primario-tinte-hover);
+  border-radius: 6px;
+  padding: 4px;
+
+  &__enlace {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 36px;
+    padding: 0;
+    border-radius: 6px;
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-medio);
+    font-size: var(--tamano-encabezado-2);
+    line-height: var(--interlineado-encabezado-2);
+    text-align: center;
+    color: var(--color-acento);
+    opacity: 0.72;
+    text-decoration: none;
+    transition: all 0.2s ease;
+
+    &:hover {
+      opacity: 1;
+      color: var(--color-acento);
+    }
+
+    &:focus-visible {
+      outline: var(--borde-foco) solid var(--color-primario);
+      outline-offset: 2px;
+    }
+  }
+
+  &__enlace--activo {
+    background-color: var(--color-superficie);
+    color: var(--color-acento);
+    opacity: 1;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+
+  @include escritorio {
+    gap: 8px;
+    padding: 4px;
+
+    &__enlace {
+      height: 40px;
+      font-size: var(--tamano-encabezado-1);
+      line-height: var(--interlineado-encabezado-1);
+    }
+  }
+}
