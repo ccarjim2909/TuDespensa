@@ -4,7 +4,7 @@
 
 | Qué | Enlace |
 |---|---|
-| Aplicación publicada | |
+| Aplicación publicada | [TuDespensa](https://ccarjim2909.github.io/TuDespensa/) |
 | Página de componentes | |
 | Archivo de Figma (versión "Entrega Órbita 2") | |
 
