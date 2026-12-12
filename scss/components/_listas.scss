@@ -21,7 +21,7 @@
   }
 
   @include escritorio {
-    gap: 24px;
+    gap: 1.5rem;
   }
 }
 
@@ -44,7 +44,7 @@
 
   @include escritorio {
     grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
+    gap: 1.5rem;
   }
 }
 
