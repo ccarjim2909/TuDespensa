@@ -37,52 +37,38 @@
 
     <section class="recetas-cabecera">
       <h1 class="recetas-cabecera__titulo">Recetas Sugeridas</h1>
-
-      <aside class="aviso-stock">
-        <figure class="aviso-stock__icono">
-          <img src="" alt="">
-        </figure>
-        <p class="aviso-stock__texto">Basado en tus ingredientes en stock</p>
-      </aside>
     </section>
 
-    <section class="recetas-propuestas">
-      <header class="recetas-propuestas__cabecera">
-        <h2 class="recetas-propuestas__titulo">Propuestas</h2>
-        <p class="recetas-propuestas__contador">2 recetas</p>
-      </header>
+    <ul class="lista-recetas">
+      <li class="lista-recetas__item">
+        <article class="tarjeta-receta">
+          <figure class="tarjeta-receta__ilustracion">
+            <img src="img/tortilla.jpg" alt="Tortilla de patatas con tomate">
+          </figure>
+          <section class="tarjeta-receta__contenido">
+            <h3 class="tarjeta-receta__titulo">Tortilla de patatas con tomate</h3>
+            <p class="tarjeta-receta__meta">15 min · Fácil</p>
+            <p class="tarjeta-receta__ingredientes">Usa: Huevos, Patatas, Tomate y Orégano</p>
+          </section>
+        </article>
+      </li>
 
-      <ul class="lista-recetas">
-        <li class="lista-recetas__item">
-          <article class="tarjeta-receta">
-            <figure class="tarjeta-receta__ilustracion">
-              <img src="" alt="Tortilla de patatas con tomate">
-            </figure>
-            <section class="tarjeta-receta__contenido">
-              <h3 class="tarjeta-receta__titulo">Tortilla de patatas con tomate</h3>
-              <p class="tarjeta-receta__meta">15 min · Fácil</p>
-              <p class="tarjeta-receta__ingredientes">Usa: Huevos, Patatas, Tomate y Orégano</p>
-            </section>
-          </article>
-        </li>
-
-        <li class="lista-recetas__item">
-          <article class="tarjeta-receta">
-            <figure class="tarjeta-receta__ilustracion">
-              <img src="" alt="Huevos salteados con patatas">
-            </figure>
-            <section class="tarjeta-receta__contenido">
-              <h3 class="tarjeta-receta__titulo">Huevos salteados con patatas</h3>
-              <p class="tarjeta-receta__meta">10 min · Fácil</p>
-              <p class="tarjeta-receta__ingredientes">Usa: Patatas y Huevos</p>
-            </section>
-          </article>
-        </li>
-      </ul>
-    </section>
+      <li class="lista-recetas__item">
+        <article class="tarjeta-receta">
+          <figure class="tarjeta-receta__ilustracion">
+            <img src="img/huevos-papas.jpg" alt="Huevos salteados con patatas">
+          </figure>
+          <section class="tarjeta-receta__contenido">
+            <h3 class="tarjeta-receta__titulo">Huevos salteados con patatas</h3>
+            <p class="tarjeta-receta__meta">10 min · Fácil</p>
+            <p class="tarjeta-receta__ingredientes">Usa: Patatas y Huevos</p>
+          </section>
+        </article>
+      </li>
+    </ul>
 
     <footer class="recetas-acciones">
-      <button type="button" class="recetas-acciones__boton boton boton--oscuro boton--grande">Generar otras recetas</button>
+      <button type="button" class="recetas-acciones__boton boton boton--primario boton--grande">Generar otras recetas</button>
     </footer>
 
   </main>

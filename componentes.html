@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TuDespensa — Muestrario de Componentes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <header class="cabecera o-contenedor">
+    <a href="index.html" class="cabecera__marca">TuDespensa</a>
+    <a href="index.html" class="cabecera__accion boton boton--secundario boton--mediano">Volver al inicio</a>
+  </header>
+
+  <main class="o-contenedor">
+
+    <section class="muestrario">
+      <h1 class="muestrario__titulo-modo">Muestrario de componentes</h1>
+      <p class="muestrario__etiqueta">
+        Revisión visual de todos los componentes del sistema TuDespensa.
+      </p>
+
+      <!-- Botones -->
+      <section class="muestrario__grupo">
+        <h3 class="muestrario__titulo-grupo">Botones</h3>
+        <div class="muestrario__fila">
+          <div>
+            <p class="muestrario__etiqueta">Primario</p>
+            <div class="muestrario__fila">
+              <button class="boton boton--primario boton--pequeno">Añadir</button>
+              <button class="boton boton--primario boton--mediano">Guardar cambios</button>
+              <button class="boton boton--primario boton--grande">Generar recetas</button>
+              <button class="boton boton--primario boton--mediano" disabled>Sin stock</button>
+            </div>
+          </div>
+          <div>
+            <p class="muestrario__etiqueta">Secundario</p>
+            <div class="muestrario__fila">
+              <button class="boton boton--secundario boton--pequeno">Editar</button>
+              <button class="boton boton--secundario boton--mediano">Ver detalle</button>
+              <button class="boton boton--secundario boton--grande">Más opciones</button>
+              <button class="boton boton--secundario boton--mediano" disabled>No disponible</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Formularios -->
+      <section class="muestrario__grupo">
+        <h3 class="muestrario__titulo-grupo">Formularios</h3>
+        <div class="muestrario__fila">
+          <div style="min-width: 260px;">
+            <p class="muestrario__etiqueta">Campo normal</p>
+            <div class="campo">
+              <label for="muestra-email" class="campo__etiqueta">Correo electrónico</label>
+              <input type="email" id="muestra-email" name="email" class="campo__entrada" placeholder="ejemplo@correo.com">
+            </div>
+          </div>
+          <div style="min-width: 260px;">
+            <p class="muestrario__etiqueta">Campo con valor</p>
+            <div class="campo">
+              <label for="muestra-pass" class="campo__etiqueta">Contraseña</label>
+              <input type="password" id="muestra-pass" name="password" class="campo__entrada" placeholder="••••••••" value="mi-contraseña">
+            </div>
+          </div>
+          <div style="min-width: 260px;">
+            <p class="muestrario__etiqueta">Campo deshabilitado</p>
+            <div class="campo">
+              <label for="muestra-tel" class="campo__etiqueta">Teléfono</label>
+              <input type="tel" id="muestra-tel" name="telefono" class="campo__entrada" placeholder="600 00 00 00" disabled>
+            </div>
+          </div>
+          <div style="min-width: 260px;">
+            <p class="muestrario__etiqueta">Campo con error</p>
+            <div class="campo campo--error">
+              <label for="muestra-user" class="campo__etiqueta">Nombre de usuario</label>
+              <input type="text" id="muestra-user" name="usuario" class="campo__entrada campo__entrada--error" placeholder="usuario">
+              <span class="campo__error">Este usuario ya está registrado.</span>
+            </div>
+          </div>
+        </div>
+        <div class="muestrario__fila">
+          <div style="min-width: 320px;">
+            <p class="muestrario__etiqueta">Formulario ingrediente</p>
+            <form class="formulario-ingrediente" action="#" method="post">
+              <label for="muestra-ing" class="formulario-ingrediente__etiqueta">Añadir alimento</label>
+              <fieldset class="formulario-ingrediente__grupo">
+                <input type="text" id="muestra-ing" name="ingrediente" class="formulario-ingrediente__entrada campo__entrada" placeholder="Ej. Huevos, Patatas..." required>
+                <button type="submit" class="formulario-ingrediente__boton boton boton--primario boton--mediano">Añadir</button>
+              </fieldset>
+            </form>
+            <p style="font-size: var(--tamano-cuerpo); opacity: 0.65; margin-top: var(--espaciado-campo-separacion);">
+              TODO: conectar con el backend del inventario.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tarjetas -->
+      <section class="muestrario__grupo">
+        <h3 class="muestrario__titulo-grupo">Tarjetas</h3>
+
+        <!-- Tarjeta destacada (index.html) -->
+        <section class="tarjeta-destacada">
+          <div class="tarjeta-destacada__contenido">
+            <h2 class="tarjeta-destacada__titulo">Cocina con tu stock</h2>
+            <p class="tarjeta-destacada__descripcion">Genera recetas con los alimentos que tienes en la despensa.</p>
+            <a href="recetas.html" class="tarjeta-destacada__boton boton boton--primario boton--pequeno">Ver recetas</a>
+          </div>
+          <figure class="tarjeta-destacada__icono">
+            <img src="img/logo.png" alt="Logo TuDespensa">
+          </figure>
+        </section>
+
+        <!-- Tarjetas sección (index.html) - dentro de cuadrícula como en la página -->
+        <ul class="o-cuadricula-secciones">
+          <li class="o-cuadricula-secciones__item">
+            <article class="tarjeta-seccion">
+              <a href="inventario.html" class="tarjeta-seccion__enlace">
+                <figure class="tarjeta-seccion__icono">
+                  <img src="img/refrigerator.svg" alt="Icono de inventario y despensa">
+                </figure>
+                <div class="tarjeta-seccion__texto">
+                  <h3 class="tarjeta-seccion__titulo">Mi Inventario / Despensa</h3>
+                  <p class="tarjeta-seccion__subtitulo">Ver y añadir alimentos</p>
+                </div>
+                <span class="tarjeta-seccion__flecha">›</span>
+              </a>
+            </article>
+          </li>
+          <li class="o-cuadricula-secciones__item">
+            <article class="tarjeta-seccion">
+              <a href="recetas.html" class="tarjeta-seccion__enlace">
+                <figure class="tarjeta-seccion__icono">
+                  <img src="img/chef-hat.svg" alt="Icono de recetas sugeridas">
+                </figure>
+                <div class="tarjeta-seccion__texto">
+                  <h3 class="tarjeta-seccion__titulo">Recetas</h3>
+                  <p class="tarjeta-seccion__subtitulo">Propuestas automáticas</p>
+                </div>
+                <span class="tarjeta-seccion__flecha">›</span>
+              </a>
+            </article>
+          </li>
+        </ul>
+
+        <!-- Tarjeta alimento (inventario.html) - dentro de cuadrícula como en la página -->
+        <ul class="o-cuadricula">
+          <li class="o-cuadricula__item">
+            <article class="tarjeta-alimento">
+              <figure class="tarjeta-alimento__imagen">
+                <img src="img/huevos.jpg" alt="Huevos">
+              </figure>
+              <h3 class="tarjeta-alimento__nombre">Huevos</h3>
+            </article>
+          </li>
+          <li class="o-cuadricula__item">
+            <article class="tarjeta-alimento">
+              <figure class="tarjeta-alimento__imagen">
+                <img src="img/tomate-frito.jpg" alt="Tomate frito">
+              </figure>
+              <h3 class="tarjeta-alimento__nombre">Tomate Frito</h3>
+            </article>
+          </li>
+        </ul>
+
+        <!-- Tarjeta receta (recetas.html) - dentro de lista como en la página -->
+        <ul class="lista-recetas">
+          <li class="lista-recetas__item">
+            <article class="tarjeta-receta">
+              <figure class="tarjeta-receta__ilustracion">
+                <img src="img/tortilla.jpg" alt="Tortilla de patatas con tomate">
+              </figure>
+              <section class="tarjeta-receta__contenido">
+                <h3 class="tarjeta-receta__titulo">Tortilla de patatas con tomate</h3>
+                <p class="tarjeta-receta__meta">15 min · Fácil</p>
+                <p class="tarjeta-receta__ingredientes">Usa: Huevos, Patatas, Tomate y Orégano</p>
+              </section>
+            </article>
+          </li>
+          <li class="lista-recetas__item">
+            <article class="tarjeta-receta">
+              <figure class="tarjeta-receta__ilustracion">
+                <img src="img/huevos-papas.jpg" alt="Huevos salteados con patatas">
+              </figure>
+              <section class="tarjeta-receta__contenido">
+                <h3 class="tarjeta-receta__titulo">Huevos salteados con patatas</h3>
+                <p class="tarjeta-receta__meta">10 min · Fácil</p>
+                <p class="tarjeta-receta__ingredientes">Usa: Patatas y Huevos</p>
+              </section>
+            </article>
+          </li>
+        </ul>
+
+        <!-- Tarjeta auth (acceso.html, registro.html) -->
+        <article class="tarjeta-auth">
+          <form class="formulario-auth" action="#" method="post">
+            <div class="campo">
+              <label for="auth-email" class="campo__etiqueta">Correo electrónico</label>
+              <input type="email" id="auth-email" name="email" class="campo__entrada" placeholder="ejemplo@correo.com" required>
+            </div>
+            <div class="campo">
+              <label for="auth-pass" class="campo__etiqueta">Contraseña</label>
+              <input type="password" id="auth-pass" name="password" class="campo__entrada" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="formulario-auth__boton boton boton--primario boton--grande">Entrar</button>
+          </form>
+        </article>
+      </section>
+
+      <!-- Detalle de alimento (ficha) -->
+      <section class="muestrario__grupo">
+        <h3 class="muestrario__titulo-grupo">Detalle de alimento</h3>
+        <section class="inventario-detalle">
+          <article class="ficha-detalle">
+            <header class="ficha-detalle__cabecera">
+              <h2 class="ficha-detalle__titulo">Huevos</h2>
+              <span class="ficha-detalle__etiqueta">Huevos y Lácteos</span>
+            </header>
+            <dl class="ficha-detalle__datos">
+              <dt>Cantidad disponible:</dt>
+              <dd>6 unidades</dd>
+              <dt>Ubicación:</dt>
+              <dd>Nevera</dd>
+              <dt>Fecha de caducidad:</dt>
+              <dd>2026-11-28</dd>
+              <dt>Notas:</dt>
+              <dd>Huevos camperos talla L.</dd>
+            </dl>
+          </article>
+        </section>
+      </section>
+    </section>
+
+  </main>
+
+  <footer class="o-contenedor" style="padding: var(--espaciado-pantalla-seccion) 0; border-top: var(--borde-secundario) solid var(--color-borde-campo);">
+    <p style="font-size: var(--tamano-cuerpo); opacity: 0.65; text-align: center; margin: 0;">
+      TuDespensa — Cristian Carrasco Jiménez · 2º DAW IES Rafael Alberti
+    </p>
+  </footer>
+
+</body>
+</html>
