@@ -9,7 +9,6 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/main.css">
 </head>
-
 <body>
 
   <header class="cabecera o-contenedor">
@@ -39,10 +38,25 @@
       <h1 class="inventario-cabecera__titulo">Mi Inventario</h1>
 
       <form class="formulario-ingrediente" action="#" method="post">
-        <label for="nuevo-ingrediente" class="formulario-ingrediente__etiqueta">Añadir alimento</label>
+        <label for="alimento-nombre" class="formulario-ingrediente__etiqueta">Añadir alimento</label>
         <fieldset class="formulario-ingrediente__grupo">
-          <input type="text" id="nuevo-ingrediente" name="ingrediente" class="formulario-ingrediente__entrada campo__entrada" placeholder="Ingrediente..." required>
-          <button type="submit" class="formulario-ingrediente__boton boton boton--oscuro boton--mediano">Añadir alimento</button>
+          <input type="text" id="alimento-nombre" name="nombre" class="campo__entrada" placeholder="Nombre del alimento" required>
+          <select id="alimento-categoria" name="categoria" class="campo__entrada" required>
+            <option value="">Selecciona una categoría</option>
+            <option value="Huevos y Lácteos">Huevos y Lácteos</option>
+            <option value="Verduras y Hortalizas">Verduras y Hortalizas</option>
+            <option value="Condimentos y Salsas">Condimentos y Salsas</option>
+            <option value="Legumbres y Cereales">Legumbres y Cereales</option>
+            <option value="Carnes y Pescados">Carnes y Pescados</option>
+          </select>
+          <input type="text" id="alimento-cantidad" name="cantidad" class="campo__entrada" placeholder="Ej. 1 kg" required>
+          <input type="date" id="alimento-caducidad" name="caducidad" class="campo__entrada" required>
+          <select id="alimento-ubicacion" name="ubicacion" class="campo__entrada" required>
+            <option value="Nevera">Nevera</option>
+            <option value="Despensa">Despensa</option>
+            <option value="Congelador">Congelador</option>
+          </select>
+          <button type="submit" class="formulario-ingrediente__boton boton boton--primario boton--mediano">Añadir alimento</button>
         </fieldset>
       </form>
     </section>
@@ -53,51 +67,36 @@
         <p class="inventario-stock__contador">4 alimentos</p>
       </header>
 
-      <ul class="o-cuadricula">
-        <li class="o-cuadricula__item">
-          <article class="tarjeta-alimento">
-            <figure class="tarjeta-alimento__imagen">
-              <img src="" alt="Huevos">
-            </figure>
-            <h3 class="tarjeta-alimento__nombre">Huevos</h3>
-            <button type="button" class="tarjeta-alimento__eliminar">Eliminar</button>
-          </article>
-        </li>
+      <section class="filtros-alimentos" aria-label="Filtros de alimentos">
+        <div class="filtros-alimentos__grupo">
+          <label for="buscador-alimentos" class="filtros-alimentos__etiqueta">Buscar</label>
+          <input type="search" id="buscador-alimentos" class="campo__entrada" placeholder="Buscar alimentos...">
+        </div>
+        <div class="filtros-alimentos__grupo">
+          <label for="filtro-categoria" class="filtros-alimentos__etiqueta">Categoría</label>
+          <select id="filtro-categoria" class="campo__entrada">
+            <option value="">Todas las categorías</option>
+          </select>
+        </div>
+        <div class="filtros-alimentos__grupo">
+          <label for="orden-alimentos" class="filtros-alimentos__etiqueta">Ordenar por</label>
+          <select id="orden-alimentos" class="campo__entrada">
+            <option value="">Por defecto</option>
+            <option value="nombre-asc">Nombre (A-Z)</option>
+            <option value="nombre-desc">Nombre (Z-A)</option>
+            <option value="caducidad-asc">Caducidad (más próxima)</option>
+            <option value="caducidad-desc">Caducidad (más lejana)</option>
+          </select>
+        </div>
+      </section>
 
-        <li class="o-cuadricula__item">
-          <article class="tarjeta-alimento">
-            <figure class="tarjeta-alimento__imagen">
-              <img src="" alt="Tomate Frito">
-            </figure>
-            <h3 class="tarjeta-alimento__nombre">Tomate Frito</h3>
-            <button type="button" class="tarjeta-alimento__eliminar">Eliminar</button>
-          </article>
-        </li>
-
-        <li class="o-cuadricula__item">
-          <article class="tarjeta-alimento">
-            <figure class="tarjeta-alimento__imagen">
-              <img src="" alt="Orégano">
-            </figure>
-            <h3 class="tarjeta-alimento__nombre">Orégano</h3>
-            <button type="button" class="tarjeta-alimento__eliminar">Eliminar</button>
-          </article>
-        </li>
-
-        <li class="o-cuadricula__item">
-          <article class="tarjeta-alimento">
-            <figure class="tarjeta-alimento__imagen">
-              <img src="" alt="Patatas">
-            </figure>
-            <h3 class="tarjeta-alimento__nombre">Patatas</h3>
-            <button type="button" class="tarjeta-alimento__eliminar">Eliminar</button>
-          </article>
-        </li>
-      </ul>
+      <ul class="o-cuadricula" id="lista-alimentos"></ul>
     </section>
 
+    <section id="detalle-alimento" class="inventario-detalle" hidden></section>
+
     <footer class="inventario-acciones">
-      <a href="recetas.html" class="inventario-acciones__boton boton boton--oscuro boton--grande">Generar recetas con este stock</a>
+      <a href="recetas.html" class="inventario-acciones__boton boton boton--primario boton--grande">Generar recetas con este stock</a>
     </footer>
 
   </main>
@@ -112,6 +111,10 @@
       </li>
     </ul>
   </nav>
+
+  <script type="module" src="./js/almacen.js"></script>
+  <script type="module" src="./js/ui.js"></script>
+  <script type="module" src="./js/inventario.js"></script>
 
 </body>
 </html>
