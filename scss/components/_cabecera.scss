@@ -1,9 +1,6 @@
 @use '../tools/mixins' as *;
 
-// Componente: Cabecera
-// Block: .cabecera
-// Elementos: __menu-btn, __titulo-movil, __marca, __nav, __lista, __item, __enlace, __enlace--activo, __accion
-// Modificador: --simple
+
 
 .cabecera {
   display: flex;
@@ -122,14 +119,12 @@
     opacity: 1;
   }
 
-  // Acción (botón de acceso) — gap 24px con el nav
+
   &__accion {
     margin-left: 1.5rem;
   }
 
   // Variante simple (sin navegación, solo marca)
-  // Comparte el mismo padding-inline, max-width y alineación izquierda que .cabecera
-  // (ambas usan .o-contenedor en el HTML)
   &.cabecera--simple {
     justify-content: flex-start;
   }

@@ -1,11 +1,6 @@
 @use '../tools/mixins' as *;
 
-// Componente: Secciones de página
-// Blocks: .inventario-cabecera, .recetas-cabecera, .recetas-propuestas, .aviso-stock, .inventario-stock, .seccion-inicio
 
-// ==========================================
-// Cabecera de inventario (inventario.html)
-// ==========================================
 .inventario-cabecera {
   display: flex;
   flex-direction: column;
@@ -22,9 +17,7 @@
   }
 }
 
-// ==========================================
-// Cabecera de recetas (recetas.html)
-// ==========================================
+
 .recetas-cabecera {
   display: flex;
   flex-direction: column;
@@ -41,9 +34,7 @@
   }
 }
 
-// ==========================================
-// Aviso stock (recetas.html)
-// ==========================================
+
 .aviso-stock {
   display: flex;
   align-items: center;
@@ -71,9 +62,7 @@
   }
 }
 
-// ==========================================
-// Cabecera de propuestas recetas (recetas.html)
-// ==========================================
+
 .recetas-propuestas {
   margin-bottom: 1.5rem;
 
@@ -104,9 +93,7 @@
   }
 }
 
-// ==========================================
-// Stock de inventario (inventario.html)
-// ==========================================
+
 .inventario-stock {
   margin-bottom: 1.5rem;
 
@@ -137,11 +124,9 @@
   }
 }
 
-// ==========================================
-// Sección inicio (index.html)
-// ==========================================
+
 .seccion-inicio {
-  margin-top: 32px;
+  margin-top: 2rem;
 
   &__titulo {
     font-family: var(--fuente-destacado);
@@ -153,7 +138,7 @@
   }
 
   @include escritorio {
-    margin-top: 40px;
+    margin-top: 2.5rem;
 
     &__titulo {
       margin-bottom: 2rem;

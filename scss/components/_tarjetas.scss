@@ -1,11 +1,6 @@
 @use '../tools/mixins' as *;
 
-// Componente: Tarjetas
-// Blocks: .tarjeta-destacada, .tarjeta-seccion, .tarjeta-alimento, .tarjeta-receta, .tarjeta-auth
 
-// ==========================================
-// Tarjeta destacada (index.html)
-// ==========================================
 .tarjeta-destacada {
   position: relative;
   display: flex;
@@ -74,8 +69,7 @@
       color: var(--color-acento);
 
       &:hover:not(:disabled):not(.boton--deshabilitado) {
-        background-color: var(--color-primario-tinte-hover);
-        color: var(--color-acento);
+        background-color: var(--color-acento);
       }
 
       &:focus-visible {
@@ -105,12 +99,12 @@
     padding: 2rem 2.5rem;
 
     &__icono {
-      width: 112px;
-      height: 112px;
+      width: 7rem;
+      height: 7rem;
 
       img {
-        width: 64px;
-        height: 64px;
+        width: 4rem;
+        height: 4rem;
       }
     }
   }
@@ -139,9 +133,7 @@
   }
 }
 
-// ==========================================
-// Tarjeta sección (index.html)
-// ==========================================
+
 .tarjeta-seccion {
   display: flex;
   flex-direction: column;
@@ -233,9 +225,7 @@
   }
 }
 
-// ==========================================
-// Tarjeta alimento (inventario.html)
-// ==========================================
+
 .tarjeta-alimento {
   display: flex;
   flex-direction: column;
@@ -268,7 +258,7 @@
 
   @media (max-width: 47.999rem) {
     &__imagen {
-      height: 120px;
+      height: 7.5rem;
     }
   }
 
@@ -348,9 +338,7 @@
   }
 }
 
-// ==========================================
-// Tarjeta receta (recetas.html)
-// ==========================================
+
 .tarjeta-receta {
   display: flex;
   flex-direction: column;
@@ -432,15 +420,12 @@
   }
 }
 
-// Contenedor de consulta para las tarjetas de receta.
-// .lista-recetas__item es el padre directo de .tarjeta-receta (recetas.html).
+
 .lista-recetas__item {
   container-type: inline-size;
 }
 
-// ==========================================
-// Tarjeta auth (acceso.html, registro.html)
-// ==========================================
+
 .tarjeta-auth {
   display: flex;
   flex-direction: column;

@@ -1,0 +1,73 @@
+
+
+.muestrario {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-pantalla-seccion);
+  padding-block: var(--espaciado-pantalla-seccion);
+}
+
+.muestrario__modo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-pantalla-seccion);
+  padding: var(--espaciado-pantalla-seccion);
+  background-color: var(--color-superficie);
+  border: var(--borde-secundario) solid var(--color-borde-campo);
+  border-radius: var(--radio-tarjeta);
+}
+
+// Modo oscuro: fuerza el esquema de color para evaluar la paleta oscura simultáneamente
+.muestrario__modo--oscuro {
+  color-scheme: dark;
+}
+
+.muestrario__titulo-modo {
+  font-family: var(--fuente-destacado);
+  font-weight: var(--peso-negrita);
+  font-size: var(--tamano-destacado);
+  line-height: var(--interlineado-destacado);
+  color: var(--color-acento);
+  margin: 0;
+}
+
+.muestrario__grupo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-campo-separacion);
+}
+
+.muestrario__titulo-grupo {
+  font-family: var(--fuente-interfaz);
+  font-weight: var(--peso-medio);
+  font-size: var(--tamano-encabezado-2);
+  line-height: var(--interlineado-encabezado-2);
+  color: var(--color-acento);
+  margin: 0 0 var(--espaciado-campo-separacion) 0;
+  padding-bottom: var(--espaciado-campo-separacion);
+  border-bottom: var(--borde-secundario) solid var(--color-borde-campo);
+}
+
+.muestrario__fila {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaciado-boton-mediano);
+  align-items: flex-start;
+}
+
+.muestrario__etiqueta {
+  font-family: var(--fuente-interfaz);
+  font-weight: var(--peso-regular);
+  font-size: var(--tamano-cuerpo);
+  line-height: var(--interlineado-cuerpo);
+  color: var(--color-acento);
+  opacity: 0.72;
+  margin: 0 0 var(--espaciado-campo-separacion) 0;
+}
+
+// Nav inferior estática para el muestrario (en páginas reales es position: fixed)
+.nav-inferior--estatica {
+  position: static;
+  height: auto;
+  margin-top: var(--espaciado-pantalla-seccion);
+}

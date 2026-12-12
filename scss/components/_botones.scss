@@ -1,10 +1,6 @@
 @use '../tools/mixins' as *;
 
-// Componente: Botón
-// Block: .boton
-// Modificadores: --primario, --secundario, --terciario, --oscuro
-// Tamaños: --pequeno, --mediano, --grande
-// Estados: hover, focus, deshabilitado
+
 
 .boton {
   display: inline-flex;
@@ -25,7 +21,7 @@
     opacity: 0.64;
   }
 
-  // Tamaño pequeño
+ 
   &.boton--pequeno {
     padding: 0 var(--espaciado-boton-pequeno);
     height: var(--medida-alto-boton-pequeno);
@@ -33,7 +29,7 @@
     line-height: var(--interlineado-cuerpo);
   }
 
-  // Tamaño mediano
+
   &.boton--mediano {
     padding: 0 var(--espaciado-boton-mediano);
     height: var(--medida-alto-boton-mediano);
@@ -41,7 +37,7 @@
     line-height: var(--interlineado-encabezado-2);
   }
 
-  // Tamaño grande
+
   &.boton--grande {
     padding: 0 var(--espaciado-boton-grande);
     height: var(--medida-alto-boton-grande);
@@ -49,7 +45,7 @@
     line-height: var(--interlineado-encabezado-1);
   }
 
-  // Variante primaria (relleno verde)
+  // Variante primaria
   &.boton--primario,
   &.boton--oscuro {
     background-color: var(--color-primario);
@@ -65,7 +61,7 @@
     }
   }
 
-  // Variante secundaria (contorno verde)
+  // Variante secundaria
   &.boton--secundario {
     background-color: transparent;
     border: var(--borde-secundario) solid var(--color-primario);

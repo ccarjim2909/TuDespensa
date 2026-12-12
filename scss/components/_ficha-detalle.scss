@@ -1,7 +1,3 @@
-// Componente: Ficha de detalle de alimento
-// Block: .ficha-detalle
-// Contenedor: .inventario-detalle
-
 .inventario-detalle {
   margin-top: var(--espaciado-pantalla-seccion);
 }
@@ -10,7 +6,7 @@
   background-color: var(--color-tarjeta);
   border: var(--borde-foco) solid var(--color-primario);
   border-radius: var(--radio-tarjeta);
-  padding: 20px;
+  padding: 1.25rem;
 }
 
 .ficha-detalle__cabecera {
@@ -18,9 +14,9 @@
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 8px;
-  padding-bottom: 12px;
-  margin-bottom: 16px;
+  gap: 0.5rem;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
   border-bottom: var(--borde-secundario) solid var(--color-borde-campo);
 }
 
@@ -35,7 +31,7 @@
 .ficha-detalle__etiqueta {
   background-color: var(--color-primario-tinte-hover);
   color: var(--color-primario);
-  padding: 4px 12px;
+  padding: 0.25rem 0.75rem;
   border-radius: 999px;
   font-size: var(--tamano-cuerpo);
   font-weight: var(--peso-medio);
@@ -45,7 +41,7 @@
 .ficha-detalle__datos {
   display: grid;
   grid-template-columns: max-content 1fr;
-  gap: 8px 24px;
+  gap: 0.5rem 1.5rem;
 }
 
 .ficha-detalle__datos dt {
@@ -63,8 +59,8 @@
 }
 
 .ficha-detalle__imagen {
-  width: 200px;
-  height: 200px;
+  width: 12.5rem;
+  height: 12.5rem;
   border-radius: var(--radio-tarjeta);
   border: var(--borde-secundario) solid var(--color-borde-campo);
   overflow: hidden;

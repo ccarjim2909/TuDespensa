@@ -1,11 +1,7 @@
 @use '../tools/mixins' as *;
 
-// Componente: Acciones de página
-// Blocks: .inventario-acciones, .recetas-acciones
 
-// ==========================================
-// Acciones inventario (inventario.html)
-// ==========================================
+
 .inventario-acciones {
   display: flex;
   margin-top: 1.5rem;
@@ -51,9 +47,7 @@
   }
 }
 
-// ==========================================
-// Acciones recetas (recetas.html)
-// ==========================================
+
 .recetas-acciones {
   display: flex;
   margin-top: 1.5rem;
