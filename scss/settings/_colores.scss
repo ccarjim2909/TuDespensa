@@ -14,11 +14,11 @@
   --estado-error-hover: #{light-dark(#8C221E, #F9B8B1)};
   --estado-informacion: #{light-dark(#245AA5, #91B9F0)};
 
-  // Sombras de foco y error (con alpha por modo de color)
+  // Sombras de foco y error
   --color-sombra-foco: #{light-dark(rgba(28, 94, 58, 0.25), rgba(134, 201, 159, 0.25))};
   --color-sombra-error: #{light-dark(rgba(164, 44, 40, 0.25), rgba(240, 162, 158, 0.25))};
 
-  // Superficie elevada (tarjetas, fichas, modales)
+  // Superficie elevada
   --color-tarjeta: #{light-dark(#FFFFFF, #1F2A23)};
 
   // Semánticos

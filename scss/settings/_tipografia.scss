@@ -9,11 +9,11 @@
   --peso-negrita: 700;
 
   // Tamaños
-  --tamano-cuerpo: 0.75rem;         // 12px
-  --tamano-encabezado-2: 1rem;      // 16px
-  --tamano-encabezado-1: 1.25rem;   // 20px
-  --tamano-destacado: clamp(1.5rem, 1.25rem + 1.5vw, 2rem); // 24px móvil → 32px escritorio, fluido
-  --tamano-subtitulo: 0.875rem; // 14px
+  --tamano-cuerpo: 0.75rem;
+  --tamano-encabezado-2: 1rem;
+  --tamano-encabezado-1: 1.25rem;
+  --tamano-destacado: clamp(1.5rem, 1.25rem + 1.5vw, 2rem);
+  --tamano-subtitulo: 0.875rem;
 
   // Interlineados (números sin unidad)
   --interlineado-cuerpo: 1;
