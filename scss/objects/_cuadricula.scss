@@ -1,9 +1,11 @@
+@use '../tools/mixins' as *;
+
 .o-cuadricula {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: var(--espaciado-producto-cuadricula);
 
-  @media (min-width: 768px) {
+  @include from($bp-md) {
     grid-template-columns: repeat(4, 1fr);
   }
 }

@@ -1,9 +1,20 @@
+@use '../tools/mixins' as *;
+
 body {
   background-color: var(--color-superficie);
   color: var(--color-acento);
   font-family: var(--fuente-interfaz);
   font-size: var(--tamano-cuerpo);
   line-height: var(--interlineado-cuerpo);
+
+  // Espacio inferior en móvil para que la barra fija .nav-inferior no tape el contenido final
+  padding-bottom: var(--medida-navegacion-inferior);
+}
+
+@include escritorio {
+  body {
+    padding-bottom: 0;
+  }
 }
 
 h1 {

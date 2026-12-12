@@ -1,11 +1,13 @@
+@use '../tools/mixins' as *;
+
 .o-contenedor {
   width: 100%;
-  max-width: 1440px;
+  max-width: 90rem;
   margin-inline: auto;
   padding-inline: var(--espaciado-pantalla-seccion);
   padding-block: var(--espaciado-pantalla-seccion);
 
-  @media (min-width: 768px) {
+  @include from($bp-md) {
     padding-inline: var(--espaciado-pantalla-margen-escritorio);
   }
 }
