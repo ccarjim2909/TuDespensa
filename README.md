@@ -27,7 +27,7 @@ Proyecto de diseño de interfaces
 # Órbita 3
 
 * **Documentación de la Órbita 3:** [Ver ORBITA3.md](./ORBITA3.md)
-* **Muestrario de componentes:** [Ver componentes.html](./componentes.html)
+* **Muestrario de componentes:** [Ver componentes.html](https://ccarjim2909.github.io/TuDespensa/componentes.html)
 * **Registro de uso de IA:** [Ver CHANGELOG.md](./CHANGELOG.md)
 
 
