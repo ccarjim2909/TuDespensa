@@ -1,0 +1,118 @@
+// Componente: Ficha de detalle de alimento
+// Block: .ficha-detalle
+// Contenedor: .inventario-detalle
+
+.inventario-detalle {
+  margin-top: var(--espaciado-pantalla-seccion);
+}
+
+.ficha-detalle {
+  background-color: var(--color-tarjeta);
+  border: var(--borde-foco) solid var(--color-primario);
+  border-radius: var(--radio-tarjeta);
+  padding: 20px;
+}
+
+.ficha-detalle__cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: var(--borde-secundario) solid var(--color-borde-campo);
+}
+
+.ficha-detalle__titulo {
+  font-family: var(--fuente-interfaz);
+  font-size: 1.75rem;
+  font-weight: var(--peso-medio);
+  color: var(--color-acento);
+  margin: 0;
+}
+
+.ficha-detalle__etiqueta {
+  background-color: var(--color-primario-tinte-hover);
+  color: var(--color-primario);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: var(--tamano-cuerpo);
+  font-weight: var(--peso-medio);
+  margin: 0;
+}
+
+.ficha-detalle__datos {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 8px 24px;
+}
+
+.ficha-detalle__datos dt {
+  font-weight: var(--peso-medio);
+  font-size: 1.125rem;
+  color: var(--color-acento);
+  margin: 0;
+}
+
+.ficha-detalle__datos dd {
+  margin: 0;
+  font-size: 1.125rem;
+  color: var(--color-acento);
+  opacity: 0.9;
+}
+
+.ficha-detalle__imagen {
+  width: 200px;
+  height: 200px;
+  border-radius: var(--radio-tarjeta);
+  border: var(--borde-secundario) solid var(--color-borde-campo);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.ficha-detalle__imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ficha-detalle__contenido {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (max-width: 47.999rem) {
+  .ficha-detalle {
+    padding: var(--espaciado-campo-padding);
+  }
+
+  .ficha-detalle__cabecera {
+    padding-bottom: var(--espaciado-campo-separacion);
+    margin-bottom: var(--espaciado-campo-separacion);
+  }
+
+  .ficha-detalle__titulo {
+    font-size: 1.5rem;
+  }
+
+  .ficha-detalle__datos dt,
+  .ficha-detalle__datos dd {
+    font-size: var(--tamano-cuerpo);
+  }
+
+  .ficha-detalle__contenido {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ficha-detalle__imagen {
+    margin-top: var(--espaciado-pantalla-seccion);
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+}

@@ -1,0 +1,42 @@
+// Componente: Filtros de alimentos
+// Block: .filtros-alimentos
+// Elementos: __grupo, __etiqueta
+
+.filtros-alimentos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaciado-pantalla-seccion);
+  margin-bottom: var(--espaciado-pantalla-seccion);
+  padding: var(--espaciado-pantalla-seccion);
+  background-color: var(--color-superficie);
+  border: var(--borde-secundario) solid var(--color-borde-campo);
+  border-radius: var(--radio-tarjeta);
+}
+
+@media (max-width: 47.999rem) {
+  .filtros-alimentos {
+    padding: var(--espaciado-campo-padding);
+    gap: var(--espaciado-campo-separacion);
+  }
+
+  .filtros-alimentos__grupo {
+    min-width: 100%;
+  }
+}
+
+.filtros-alimentos__grupo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-campo-separacion);
+  flex: 1;
+  min-width: 200px;
+}
+
+.filtros-alimentos__etiqueta {
+  font-family: var(--fuente-interfaz);
+  font-weight: var(--peso-medio);
+  font-size: var(--tamano-cuerpo);
+  line-height: var(--interlineado-cuerpo);
+  color: var(--color-acento);
+  margin: 0;
+}

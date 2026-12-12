@@ -1,0 +1,75 @@
+// Componente: Detalle de alimento (ficha)
+// Block: .inventario-detalle (contenedor)
+// Elementos internos del despliegable: .ficha-detalle, __cabecera, __titulo, __etiqueta, __datos
+
+.inventario-detalle {
+  padding: var(--espaciado-pantalla-seccion) 0;
+}
+
+.ficha-detalle {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-pantalla-seccion);
+  padding: var(--espaciado-pantalla-seccion);
+  max-width: 80rem;
+  margin: 0 auto;
+  background-color: #141A19;
+  border: 1px solid #2E7D5A;
+  border-radius: var(--radio-tarjeta);
+  color: var(--neutro-superficie);
+  transition: all 0.2s ease;
+}
+
+.ficha-detalle__cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espaciado-boton-separacion);
+  padding-bottom: var(--espaciado-campo-separacion);
+  border-bottom: 1px solid #2E7D5A;
+  margin-bottom: var(--espaciado-pantalla-seccion);
+}
+
+.ficha-detalle__titulo {
+  font-family: var(--fuente-destacado);
+  font-weight: var(--peso-negrita);
+  font-size: var(--tamano-destacado);
+  line-height: var(--interlineado-destacado);
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.ficha-detalle__etiqueta {
+  font-family: var(--fuente-interfaz);
+  font-weight: var(--peso-medio);
+  font-size: var(--tamano-cuerpo);
+  line-height: var(--interlineado-cuerpo);
+  color: #161E19;
+  background-color: #86C99F;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  margin: 0;
+}
+
+.ficha-detalle__datos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espaciado-campo-separacion);
+}
+
+.ficha-detalle__datos dt {
+  font-family: var(--fuente-interfaz);
+  font-weight: var(--peso-medio);
+  font-size: var(--tamano-cuerpo);
+  line-height: var(--interlineado-cuerpo);
+  color: #B9C4C0;
+  margin: 0;
+}
+
+.ficha-detalle__datos dd {
+  font-family: var(--fuente-interfaz);
+  font-size: var(--tamano-cuerpo);
+  line-height: var(--interlineado-cuerpo);
+  color: #FFFFFF;
+  margin: 0;
+}

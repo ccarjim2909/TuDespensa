@@ -1,0 +1,97 @@
+// Componente: Guía de conservación
+// Block: .tarjeta-ayuda
+// Elementos: __titulo, __contenido, __estado
+// Modificador: __estado--error
+
+@use '../tools/mixins' as *;
+
+.tarjeta-ayuda {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-campo-separacion);
+  padding: var(--espaciado-pantalla-seccion);
+  background-color: var(--color-superficie);
+  border: var(--borde-secundario) solid var(--color-borde-campo);
+  border-radius: var(--radio-tarjeta);
+  margin-top: var(--espaciado-pantalla-seccion);
+  margin-bottom: var(--espaciado-pantalla-margen-escritorio);
+  transition: all 0.2s ease;
+}
+
+.tarjeta-ayuda__contenido {
+  font-family: var(--fuente-interfaz);
+  font-size: var(--tamano-subtitulo);
+  line-height: 1.5;
+  color: var(--color-acento);
+  margin: 0;
+  opacity: 0.92;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espaciado-pantalla-seccion);
+
+  @include escritorio {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+.tarjeta-ayuda__contenido p {
+  margin: 0 0 var(--espaciado-campo-separacion) 0;
+}
+
+.tarjeta-ayuda__categoria {
+  font-family: var(--fuente-interfaz);
+  font-weight: var(--peso-negrita);
+  font-size: var(--tamano-encabezado-2);
+  line-height: var(--interlineado-encabezado-2);
+  color: var(--color-acento);
+  margin: 0 0 var(--espaciado-campo-separacion) 0;
+}
+
+.tarjeta-ayuda__titulo {
+  font-family: var(--fuente-destacado);
+  font-weight: var(--peso-negrita);
+  font-size: var(--tamano-destacado);
+  line-height: var(--interlineado-destacado);
+  color: var(--color-acento);
+  margin: 0;
+}
+
+.tarjeta-ayuda__contenido {
+  font-family: var(--fuente-interfaz);
+  font-size: var(--tamano-encabezado-2);
+  line-height: var(--interlineado-encabezado-1);
+  color: var(--color-acento);
+  white-space: pre-wrap;
+  margin: 0;
+  opacity: 0.92;
+}
+
+.tarjeta-ayuda__contenido p {
+  margin: 0 0 var(--espaciado-campo-separacion) 0;
+}
+
+.tarjeta-ayuda__categoria-bloque {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-campo-separacion);
+  background-color: var(--color-superficie);
+  border: var(--borde-secundario) solid var(--color-borde-campo);
+  border-radius: var(--radio-campo);
+  padding: var(--espaciado-pantalla-seccion);
+}
+
+.tarjeta-ayuda__estado {
+  font-family: var(--fuente-interfaz);
+  font-size: var(--tamano-cuerpo);
+  line-height: var(--interlineado-cuerpo);
+  color: var(--color-acento);
+  opacity: 0.72;
+  margin: 0;
+}
+
+.tarjeta-ayuda__estado.tarjeta-ayuda__error {
+  color: var(--color-estado-error);
+  opacity: 1;
+}
