@@ -7,24 +7,24 @@
 .autenticacion {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 1.5rem;
   width: 100%;
-  max-width: 480px;
+  max-width: 30rem;
   margin-inline: auto;
 
   &__cabecera {
     display: flex;
     align-items: center;
-    gap: 12px;
-    margin-bottom: 8px;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
   }
 
   &__volver {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 32px;
-    height: 32px;
+    width: 2rem;
+    height: 2rem;
     font-family: var(--fuente-interfaz);
     font-weight: var(--peso-negrita);
     font-size: var(--tamano-destacado);
@@ -59,7 +59,7 @@
   }
 
   @include escritorio {
-    max-width: 600px;
-    gap: 32px;
+    max-width: 37.5rem;
+    gap: 2rem;
   }
 }

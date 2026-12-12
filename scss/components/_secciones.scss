@@ -9,8 +9,8 @@
 .inventario-cabecera {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  margin-bottom: 24px;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
 
   &__titulo {
     font-family: var(--fuente-destacado);
@@ -28,8 +28,8 @@
 .recetas-cabecera {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  margin-bottom: 24px;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
 
   &__titulo {
     font-family: var(--fuente-destacado);
@@ -47,8 +47,8 @@
 .aviso-stock {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 16px;
+  gap: 0.75rem;
+  padding: 1rem;
   background-color: var(--color-primario-tinte-hover);
   border-radius: var(--radio-tarjeta);
 
@@ -56,8 +56,8 @@
     flex-shrink: 0;
 
     img {
-      width: 48px;
-      height: 48px;
+      width: 3rem;
+      height: 3rem;
     }
   }
 
@@ -75,13 +75,13 @@
 // Cabecera de propuestas recetas (recetas.html)
 // ==========================================
 .recetas-propuestas {
-  margin-bottom: 24px;
+  margin-bottom: 1.5rem;
 
   &__cabecera {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 16px;
+    margin-bottom: 1rem;
   }
 
   &__titulo {
@@ -108,13 +108,13 @@
 // Stock de inventario (inventario.html)
 // ==========================================
 .inventario-stock {
-  margin-bottom: 24px;
+  margin-bottom: 1.5rem;
 
   &__cabecera {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 16px;
+    margin-bottom: 1rem;
   }
 
   &__titulo {
@@ -141,7 +141,7 @@
 // Sección inicio (index.html)
 // ==========================================
 .seccion-inicio {
-  margin-top: 48px;
+  margin-top: 32px;
 
   &__titulo {
     font-family: var(--fuente-destacado);
@@ -149,14 +149,14 @@
     font-size: var(--tamano-destacado);
     line-height: var(--interlineado-destacado);
     color: var(--color-acento);
-    margin: 0 0 24px 0;
+    margin: 0 0 1.5rem 0;
   }
 
   @include escritorio {
-    margin-top: 64px;
+    margin-top: 40px;
 
     &__titulo {
-      margin-bottom: 32px;
+      margin-bottom: 2rem;
     }
   }
 }

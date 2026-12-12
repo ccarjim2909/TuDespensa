@@ -7,21 +7,40 @@
 // Tarjeta destacada (index.html)
 // ==========================================
 .tarjeta-destacada {
+  position: relative;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
-  gap: 24px;
-  padding: 24px;
-  background-color: var(--color-primario);
+  gap: 1.5rem;
+  padding: 1.5rem;
   border-radius: var(--radio-tarjeta);
   color: var(--neutro-superficie);
+  overflow: hidden;
+
+  background-image: url('../img/encimera.jpeg');
+  background-size: cover;
+  background-position: center;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(20, 26, 25, 0.65) 0%, rgba(20, 26, 25, 0.35) 100%);
+    z-index: 0;
+  }
 
   &__contenido {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    flex: 1;
+    position: relative;
+    z-index: 1;
+    background: rgba(20, 26, 25, 0.65);
+    padding: 1.5rem;
+    border-radius: var(--radio-tarjeta);
+  }
+
+  &__icono {
+    position: relative;
+    z-index: 1;
   }
 
   &__titulo {
@@ -29,8 +48,9 @@
     font-weight: var(--peso-negrita);
     font-size: var(--tamano-destacado);
     line-height: var(--interlineado-destacado);
-    color: var(--neutro-superficie);
+    color: light-dark(#FFFFFF, #FFFFFF);
     margin: 0;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
   }
 
   &__descripcion {
@@ -38,22 +58,29 @@
     font-weight: var(--peso-regular);
     font-size: var(--tamano-encabezado-2);
     line-height: var(--interlineado-encabezado-2);
-    color: var(--neutro-superficie);
-    opacity: 0.92;
+    color: light-dark(#E8E8E0, #E8E8E0);
+    opacity: 1;
     margin: 0;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
   }
 
   &__boton {
     align-self: flex-start;
     width: fit-content;
 
+    &.boton--primario,
     &.boton--oscuro {
       background-color: var(--color-superficie);
       color: var(--color-acento);
 
-      &:hover {
-        background-color: var(--color-acento);
-        color: var(--color-primario);
+      &:hover:not(:disabled):not(.boton--deshabilitado) {
+        background-color: var(--color-primario-tinte-hover);
+        color: var(--color-acento);
+      }
+
+      &:focus-visible {
+        outline: var(--borde-foco) solid var(--color-primario);
+        outline-offset: 2px;
       }
     }
   }
@@ -62,20 +89,53 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 72px;
-    height: 72px;
-    background-color: var(--color-primario-tinte-hover);
-    border-radius: var(--radio-escaner-captura);
-    flex-shrink: 0;
+    width: 8rem;
+    height: 8rem;
+    background-color: var(--color-superficie);
+    border-radius: 50%;
 
     img {
-      width: 32px;
-      height: 32px;
+      width: 85%;
+      height: 85%;
+      object-fit: contain;
     }
   }
 
   @include escritorio {
-    padding: 32px 40px;
+    padding: 2rem 2.5rem;
+
+    &__icono {
+      width: 112px;
+      height: 112px;
+
+      img {
+        width: 64px;
+        height: 64px;
+      }
+    }
+  }
+
+  @media (max-width: 47.999rem) {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    padding: 1.5rem;
+
+    &__icono {
+      width: 6rem;
+      height: 6rem;
+
+      img {
+        width: 75%;
+        height: 75%;
+      }
+    }
+
+    &__boton {
+      align-self: center;
+      width: auto;
+    }
   }
 }
 
@@ -85,8 +145,8 @@
 .tarjeta-seccion {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 12px;
+  gap: 0.5rem;
+  padding: 0.75rem;
   background-color: var(--color-superficie);
   border: var(--borde-secundario) solid var(--color-borde-campo);
   border-radius: var(--radio-tarjeta);
@@ -107,11 +167,11 @@
 
   &__enlace {
     width: 100%;
-    min-height: 112px;
-    padding: 24px;
+    min-height: 7rem;
+    padding: 1.5rem;
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 1rem;
     height: 100%;
     text-decoration: none;
     color: inherit;
@@ -120,7 +180,7 @@
   &__texto {
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: 0.25rem;
     flex: 1;
   }
 
@@ -128,23 +188,28 @@
     margin-left: auto;
     font-family: var(--fuente-interfaz);
     font-weight: var(--peso-negrita);
-    font-size: var(--tamano-encabezado-2);
-    line-height: var(--interlineado-encabezado-2);
+    font-size: var(--tamano-encabezado-1);
+    line-height: var(--interlineado-encabezado-1);
     color: var(--color-acento);
+  }
+
+  &:hover &__flecha {
+    color: var(--color-primario);
   }
 
   &__icono {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 48px;
-    height: 48px;
+    width: 4.375rem;
+    height: 4.375rem;
     background-color: var(--color-primario-tinte-hover);
-    border-radius: var(--radio-producto-imagen);
+    border-radius: 50%;
 
     img {
-      width: 24px;
-      height: 24px;
+      width: 70%;
+      height: 70%;
+      object-fit: contain;
     }
   }
 
@@ -160,7 +225,7 @@
   &__subtitulo {
     font-family: var(--fuente-interfaz);
     font-weight: var(--peso-regular);
-    font-size: var(--tamano-cuerpo);
+    font-size: var(--tamano-subtitulo);
     line-height: var(--interlineado-cuerpo);
     color: var(--color-acento);
     opacity: 0.72;
@@ -174,8 +239,8 @@
 .tarjeta-alimento {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 12px;
+  gap: 0.5rem;
+  padding: 0.75rem;
   background-color: var(--color-superficie);
   border: var(--borde-secundario) solid var(--color-borde-campo);
   border-radius: var(--radio-tarjeta);
@@ -201,6 +266,12 @@
     }
   }
 
+  @media (max-width: 47.999rem) {
+    &__imagen {
+      height: 120px;
+    }
+  }
+
   &__nombre {
     font-family: var(--fuente-interfaz);
     font-weight: var(--peso-medio);
@@ -208,6 +279,45 @@
     line-height: var(--interlineado-encabezado-2);
     color: var(--color-acento);
     margin: 0;
+  }
+
+  &__categoria {
+    font-family: var(--fuente-interfaz);
+    font-size: var(--tamano-cuerpo);
+    line-height: var(--interlineado-cuerpo);
+    color: var(--color-acento);
+    opacity: 0.72;
+    margin: 0;
+  }
+
+  &__detalle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0 var(--espaciado-boton-mediano);
+    height: var(--medida-alto-boton-mediano);
+    font-family: var(--fuente-interfaz);
+    font-weight: var(--peso-medio);
+    font-size: var(--tamano-cuerpo);
+    line-height: var(--interlineado-cuerpo);
+    color: var(--color-acento);
+    background-color: var(--color-primario-tinte-hover);
+    border: var(--borde-secundario) solid var(--color-borde-campo);
+    border-radius: var(--radio-boton);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: auto;
+  }
+
+  &__detalle:hover {
+    background-color: var(--color-primario);
+    color: var(--neutro-superficie);
+  }
+
+  &__detalle:focus-visible {
+    outline: var(--borde-foco) solid var(--color-primario);
+    outline-offset: 2px;
   }
 
   &__eliminar {
@@ -243,8 +353,9 @@
 // ==========================================
 .tarjeta-receta {
   display: flex;
-  gap: 16px;
-  padding: 12px;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0.75rem;
   background-color: var(--color-superficie);
   border: var(--borde-secundario) solid var(--color-borde-campo);
   border-radius: var(--radio-tarjeta);
@@ -275,8 +386,8 @@
     margin: 0;
 
     img {
-      width: 88px;
-      height: 88px;
+      width: 5.5rem;
+      height: 5.5rem;
       object-fit: cover;
     }
   }
@@ -284,7 +395,7 @@
   &__contenido {
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: 0.375rem;
     flex: 1;
   }
 
@@ -315,6 +426,16 @@
     color: var(--color-acento);
     margin: 0;
   }
+
+  @container (min-width: #{$bp-md}) {
+    flex-direction: row;
+  }
+}
+
+// Contenedor de consulta para las tarjetas de receta.
+// .lista-recetas__item es el padre directo de .tarjeta-receta (recetas.html).
+.lista-recetas__item {
+  container-type: inline-size;
 }
 
 // ==========================================
@@ -323,8 +444,8 @@
 .tarjeta-auth {
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  padding: 24px;
+  gap: 1.25rem;
+  padding: 1.5rem;
   background-color: var(--color-superficie);
   border: var(--borde-secundario) solid var(--color-borde-campo);
   border-radius: var(--radio-tarjeta);
