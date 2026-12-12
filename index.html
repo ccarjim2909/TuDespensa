@@ -14,10 +14,6 @@
 
   <header class="cabecera o-contenedor">
     
-    <!-- boton hamburguesa y titulo de movil qie ya ocultare mas adelante -->
-    <p class="cabecera__titulo-movil">Inicio</p>
-
-
 
     <a href="index.html" class="cabecera__marca">TuDespensa</a>
     <nav class="cabecera__nav">
@@ -45,11 +41,11 @@
       <div class="tarjeta-destacada__contenido">
         <h1 class="tarjeta-destacada__titulo">Cocina con tu stock</h1>
         <p class="tarjeta-destacada__descripcion">Genera recetas con los alimentos que tienes.</p>
-        <a href="recetas.html" class="tarjeta-destacada__boton boton boton--oscuro boton--pequeno">Ver recetas</a>
+        <a href="recetas.html" class="tarjeta-destacada__boton boton boton--primario boton--mediano">Ver recetas</a>
       </div>
 
       <figure class="tarjeta-destacada__icono">
-        <img src="" alt="">
+        <img src="img/logo.png" alt="Logo TuDespensa">
       </figure>
     </section>
 
@@ -63,7 +59,7 @@
           <article class="tarjeta-seccion">
             <a href="inventario.html" class="tarjeta-seccion__enlace">
               <figure class="tarjeta-seccion__icono">
-                <img src="" alt="">
+                <img src="img/refrigerator.svg" alt="Icono de inventario y despensa">
               </figure>
               <div class="tarjeta-seccion__texto">
                 <h3 class="tarjeta-seccion__titulo">Mi Inventario / Despensa</h3>
@@ -78,7 +74,7 @@
           <article class="tarjeta-seccion">
             <a href="recetas.html" class="tarjeta-seccion__enlace">
               <figure class="tarjeta-seccion__icono">
-                <img src="" alt="">
+                <img src="img/chef-hat.svg" alt="Icono de recetas sugeridas">
               </figure>
               <div class="tarjeta-seccion__texto">
                 <h3 class="tarjeta-seccion__titulo">Recetas</h3>
@@ -92,10 +88,35 @@
       </ul>
     </section>
 
+    <section class="tarjeta-ayuda">
+      <h2 class="tarjeta-ayuda__titulo">Guía de conservación</h2>
+      <div class="tarjeta-ayuda__contenido">
+        <article class="tarjeta-ayuda__categoria-bloque">
+          <h3 class="tarjeta-ayuda__categoria">Huevos y lácteos</h3>
+          <p>Conserva los huevos en nevera, en su cartón original. La leche abierta debe guardarse en frío y consumirse en pocos días. El queso rallado se conserva mejor en bolsa cerrada en nevera.</p>
+        </article>
+        <article class="tarjeta-ayuda__categoria-bloque">
+          <h3 class="tarjeta-ayuda__categoria">Verduras y hortalizas</h3>
+          <p>Patatas y cebollas: lugar seco, fresco y oscuro (despensa). Tomate, zanahorias y pimientos: nevera, en el cajón de verduras.</p>
+        </article>
+        <article class="tarjeta-ayuda__categoria-bloque">
+          <h3 class="tarjeta-ayuda__categoria">Condimentos y salsas</h3>
+          <p>Aceite de oliva: botella oscura, lejos del calor y la luz. Salsas abiertas (tomate frito): nevera y consumir pronto. Especias secas: recipiente hermético, lejos de la humedad.</p>
+        </article>
+        <article class="tarjeta-ayuda__categoria-bloque">
+          <h3 class="tarjeta-ayuda__categoria">Legumbres y cereales</h3>
+          <p>Arroz y pasta: recipiente cerrado, despensa seca. Legumbres secas: lugar fresco y seco, duran meses.</p>
+        </article>
+        <article class="tarjeta-ayuda__categoria-bloque">
+          <h3 class="tarjeta-ayuda__categoria">Carnes y pescados</h3>
+          <p>Pollo y pescado en nevera, consumir en 1-2 días. Si no los vas a usar pronto, congélalos en bolsas herméticas.</p>
+        </article>
+      </div>
+    </section>
+
   </main>
 
 
-  <!-- este es el nav inferior del movil, que mas adelante ocultare -->
   <nav class="nav-inferior">
     <ul class="nav-inferior__lista">
       <li class="nav-inferior__item">
@@ -106,6 +127,8 @@
       </li>
     </ul>
   </nav>
+
+  <script type="module" src="./js/inicio.js"></script>
 
 </body>
 </html>
