@@ -25,7 +25,7 @@ export function renderizarListadoAlimentos(contenedor, alimentos, panelDetalle) 
   if (alimentos.length === 0) {
     const li = document.createElement("li");
     li.className = "o-cuadricula__item";
-    li.innerHTML = "<p style='grid-column: 1 / -1; text-align: center; opacity: 0.72;'>No hay alimentos que coincidan con los filtros.</p>";
+    li.innerHTML = "<p class='listado__vacio'>No hay alimentos que coincidan con los filtros.</p>";
     contenedor.appendChild(li);
     return;
   }

@@ -57,7 +57,7 @@ En esta órbita añadí cosas que no estaban en los wireframes iniciales de Figm
 * **Imágenes reales**: puse fotos JPG de los alimentos (`huevos.jpg`, `tomate-frito.jpg`, `oregano.jpg`, `patatas.jpg`, `tortilla.jpg`, `huevos-papas.jpg`) y los iconos SVG de sección (`refrigerator.svg`, `chef-hat.svg`, `icono-stock.svg`, `icono-recetas.svg`, `icono-recetas-seccion.svg`, `icono-inventario.svg`).
 * **Formulario de ingrediente sin sesión** (`inventario.html`): está siempre habilitado y los alimentos se guardan en `localStorage` con JavaScript.
 * **Filtros de alimentos** (`inventario.html`): buscador por nombre, filtro por categoría y ordenador por nombre/caducidad, con renderizado dinámico mediante JavaScript.
-* **JavaScript**: `js/almacen.js` (almacenamiento en `localStorage` y `sessionStorage`), `js/ui.js` (renderizado de tarjetas y fichas), `js/inventario.js` (filtros, formulario, apertura de ficha al hacer clic), `js/inicio.js` (carga de `ayuda.txt` con `fetch`).
+* **JavaScript**: `js/almacen.js` (almacenamiento en `localStorage` y `sessionStorage`), `js/ui.js` (renderizado de tarjetas y fichas), `js/inventario.js` (filtros, formulario, apertura de ficha al hacer clic).
 
 ### Uso de IA y pendientes
 

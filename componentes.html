@@ -53,28 +53,28 @@
       <section class="muestrario__grupo">
         <h3 class="muestrario__titulo-grupo">Formularios</h3>
         <div class="muestrario__fila">
-          <div style="min-width: 260px;">
+          <div class="muestrario__campo-contenedor">
             <p class="muestrario__etiqueta">Campo normal</p>
             <div class="campo">
               <label for="muestra-email" class="campo__etiqueta">Correo electrónico</label>
               <input type="email" id="muestra-email" name="email" class="campo__entrada" placeholder="ejemplo@correo.com">
             </div>
           </div>
-          <div style="min-width: 260px;">
+          <div class="muestrario__campo-contenedor">
             <p class="muestrario__etiqueta">Campo con valor</p>
             <div class="campo">
               <label for="muestra-pass" class="campo__etiqueta">Contraseña</label>
               <input type="password" id="muestra-pass" name="password" class="campo__entrada" placeholder="••••••••" value="mi-contraseña">
             </div>
           </div>
-          <div style="min-width: 260px;">
+          <div class="muestrario__campo-contenedor">
             <p class="muestrario__etiqueta">Campo deshabilitado</p>
             <div class="campo">
               <label for="muestra-tel" class="campo__etiqueta">Teléfono</label>
               <input type="tel" id="muestra-tel" name="telefono" class="campo__entrada" placeholder="600 00 00 00" disabled>
             </div>
           </div>
-          <div style="min-width: 260px;">
+          <div class="muestrario__campo-contenedor">
             <p class="muestrario__etiqueta">Campo con error</p>
             <div class="campo campo--error">
               <label for="muestra-user" class="campo__etiqueta">Nombre de usuario</label>
@@ -84,7 +84,7 @@
           </div>
         </div>
         <div class="muestrario__fila">
-          <div style="min-width: 320px;">
+          <div class="muestrario__campo-contenedor muestrario__campo-contenedor--ingrediente">
             <p class="muestrario__etiqueta">Formulario ingrediente</p>
             <form class="formulario-ingrediente" action="#" method="post">
               <label for="muestra-ing" class="formulario-ingrediente__etiqueta">Añadir alimento</label>
@@ -93,7 +93,7 @@
                 <button type="submit" class="formulario-ingrediente__boton boton boton--primario boton--mediano">Añadir</button>
               </fieldset>
             </form>
-            <p style="font-size: var(--tamano-cuerpo); opacity: 0.65; margin-top: var(--espaciado-campo-separacion);">
+            <p class="muestrario__nota">
               TODO: conectar con el backend del inventario.
             </p>
           </div>
@@ -238,8 +238,8 @@
 
   </main>
 
-  <footer class="o-contenedor" style="padding: var(--espaciado-pantalla-seccion) 0; border-top: var(--borde-secundario) solid var(--color-borde-campo);">
-    <p style="font-size: var(--tamano-cuerpo); opacity: 0.65; text-align: center; margin: 0;">
+  <footer class="o-contenedor pie-pagina">
+    <p class="muestrario__pie">
       TuDespensa — Cristian Carrasco Jiménez · 2º DAW IES Rafael Alberti
     </p>
   </footer>

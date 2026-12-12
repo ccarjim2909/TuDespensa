@@ -21,6 +21,11 @@
   // Superficie elevada
   --color-tarjeta: #{light-dark(#FFFFFF, #1F2A23)};
 
+  // Superficie elevada con overlay
+  --color-superficie-overlay: #{light-dark(rgba(20, 26, 25, 0.65), rgba(20, 26, 25, 0.65))};
+  --color-texto-sobre-imagen: #{light-dark(#FFFFFF, #FFFFFF)};
+  --color-subtitulo-sobre-imagen: #{light-dark(#E8E8E0, #E8E8E0)};
+
   // Semánticos
   --color-primario: #{light-dark(#1C5E3A, #86C99F)};
   --color-primario-tinte-hover: #{light-dark(#E4F1E8, #293E31)};

@@ -22,7 +22,7 @@
 
 .ficha-detalle__titulo {
   font-family: var(--fuente-interfaz);
-  font-size: 1.75rem;
+  font-size: var(--tamano-ficha-titulo);
   font-weight: var(--peso-medio);
   color: var(--color-acento);
   margin: 0;
@@ -46,14 +46,14 @@
 
 .ficha-detalle__datos dt {
   font-weight: var(--peso-medio);
-  font-size: 1.125rem;
+  font-size: var(--tamano-ficha-dato);
   color: var(--color-acento);
   margin: 0;
 }
 
 .ficha-detalle__datos dd {
   margin: 0;
-  font-size: 1.125rem;
+  font-size: var(--tamano-ficha-dato);
   color: var(--color-acento);
   opacity: 0.9;
 }

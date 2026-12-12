@@ -20,6 +20,12 @@
   }
 }
 
+.listado__vacio {
+  grid-column: 1 / -1;
+  text-align: center;
+  opacity: 0.72;
+}
+
 
 .o-cuadricula-secciones {
   display: grid;
