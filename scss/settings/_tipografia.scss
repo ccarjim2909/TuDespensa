@@ -12,11 +12,12 @@
   --tamano-cuerpo: 0.75rem;         // 12px
   --tamano-encabezado-2: 1rem;      // 16px
   --tamano-encabezado-1: 1.25rem;   // 20px
-  --tamano-destacado: 1.5rem;       // 24px
+  --tamano-destacado: clamp(1.5rem, 1.25rem + 1.5vw, 2rem); // 24px móvil → 32px escritorio, fluido
+  --tamano-subtitulo: 0.875rem; // 14px
 
-  // Interlineados
-  --interlineado-cuerpo: 1rem;          // 16px
-  --interlineado-encabezado-2: 1.5rem;  // 24px
-  --interlineado-encabezado-1: 1.75rem; // 28px
-  --interlineado-destacado: 2rem;       // 32px
+  // Interlineados (números sin unidad)
+  --interlineado-cuerpo: 1;
+  --interlineado-encabezado-2: 1.5;
+  --interlineado-encabezado-1: 1.75;
+  --interlineado-destacado: 2;
 }

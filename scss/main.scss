@@ -1,16 +1,26 @@
+// Capas ITCSS en orden de cascada (settings → generic → elements → objects → components).
+// Sass requiere que los @use se escriban antes de cualquier otra regla, por lo que se
+// agrupan aquí por capa en el mismo orden. Los estilos de una capa posterior ganan a los
+// de una capa anterior ante igual especificidad, sin necesidad de !important.
+
+// @layer settings
 @use 'settings/colores';
 @use 'settings/tamanos';
 @use 'settings/tipografia';
 
 @use 'tools/mixins';
 
+// @layer generic
 @use 'generic/reset';
 
+// @layer elements
 @use 'elements/base';
 
+// @layer objects
 @use 'objects/contenedor';
 @use 'objects/cuadricula';
 
+// @layer components
 @use 'components/botones';
 @use 'components/cabecera';
 @use 'components/nav-inferior';
@@ -21,3 +31,9 @@
 @use 'components/secciones';
 @use 'components/listas';
 @use 'components/acciones';
+@use 'components/componentes';
+@use 'components/tarjeta-ayuda';
+@use 'components/filtros-alimentos';
+@use 'components/ficha-detalle';
+
+@layer settings, generic, elements, objects, components;

@@ -1,6 +1,23 @@
-// Para pasar de móvil a escritorio
+// Breakpoints en rem (1 rem = 16px)
+// $bp-sm: 36rem  → 576px
+// $bp-md: 48rem  → 768px
+// $bp-lg: 62rem  → 992px
+// $bp-xl: 80rem  → 1280px
+$bp-sm: 36rem;
+$bp-md: 48rem;
+$bp-lg: 62rem;
+$bp-xl: 80rem;
+
+// A partir de un breakpoint (min-width)
+@mixin from($bp) {
+  @media (min-width: $bp) {
+    @content;
+  }
+}
+
+// Para pasar de móvil a escritorio (mantiene compatibilidad con parciales existentes)
 @mixin escritorio {
-  @media (min-width: 768px) {
+  @include from($bp-md) {
     @content;
   }
 }

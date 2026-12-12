@@ -4,43 +4,44 @@
   --borde-foco: 2px;
   --borde-deshabilitado: 1px;
 
-  --radio-checkbox: 4px;
-  --radio-boton: 8px;
-  --radio-campo: 8px;
-  --radio-radio-control: 10px;
-  --radio-switch: 12px;
-  --radio-producto-imagen: 12px;
-  --radio-tarjeta: 16px;
-  --radio-escaner-captura: 36px;
+  --radio-checkbox: 0.25rem;
+  --radio-pestana: 0.375rem;
+  --radio-boton: 0.5rem;
+  --radio-campo: 0.5rem;
+  --radio-radio-control: 0.625rem;
+  --radio-switch: 0.75rem;
+  --radio-producto-imagen: 0.75rem;
+  --radio-tarjeta: 1rem;
+  --radio-escaner-captura: 2.25rem;
 
   // Botones
-  --espaciado-boton-separacion: 8px;
-  --espaciado-boton-pequeno: 12px;
-  --espaciado-boton-mediano: 16px;
-  --espaciado-boton-grande: 24px;
-  --medida-alto-boton-pequeno: 32px;
-  --medida-alto-boton-mediano: 40px;
-  --medida-alto-boton-grande: 48px;
+  --espaciado-boton-separacion: 0.5rem;
+  --espaciado-boton-pequeno: 0.75rem;
+  --espaciado-boton-mediano: 1rem;
+  --espaciado-boton-grande: 1.5rem;
+  --medida-alto-boton-pequeno: 2rem;
+  --medida-alto-boton-mediano: 2.5rem;
+  --medida-alto-boton-grande: 3rem;
 
   // Campos de formulario
-  --medida-alto-campo: 48px;
-  --espaciado-campo-padding: 16px;
-  --espaciado-campo-separacion: 8px;
+  --medida-alto-campo: 3rem;
+  --espaciado-campo-padding: 1rem;
+  --espaciado-campo-separacion: 0.5rem;
 
   // Navegacion
-  --espaciado-pantalla-seccion: 24px;
-  --espaciado-pantalla-margen-escritorio: 64px;
-  --medida-navegacion-cabecera-movil: 72px;
-  --medida-navegacion-cabecera-escritorio: 80px;
-  --medida-navegacion-inferior: 72px;
+  --espaciado-pantalla-seccion: 1.5rem;
+  --espaciado-pantalla-margen-escritorio: 4rem;
+  --medida-navegacion-cabecera-movil: 4.5rem;
+  --medida-navegacion-cabecera-escritorio: 5rem;
+  --medida-navegacion-inferior: 4.5rem;
 
   // Tarjetas
-  --medida-producto-imagen: 120px;
-  --espaciado-producto-cuadricula: 16px;
-  --medida-receta-ilustracion: 88px;
-  --espaciado-receta-tarjetas: 16px;
+  --medida-producto-imagen: 7.5rem;
+  --espaciado-producto-cuadricula: 1rem;
+  --medida-receta-ilustracion: 5.5rem;
+  --espaciado-receta-tarjetas: 1rem;
 
   // Escaner
-  --medida-escaner-marco: 280px;
-  --medida-escaner-captura: 72px;
+  --medida-escaner-marco: 17.5rem;
+  --medida-escaner-captura: 4.5rem;
 }

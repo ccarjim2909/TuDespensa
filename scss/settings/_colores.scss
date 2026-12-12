@@ -1,44 +1,36 @@
 :root {
-  // Primitivos
-  --verde-primario: #1C5E3A;
-  --verde-tinte-hover: #E4F1E8;
-  --neutro-superficie: #F1F8F3;
-  --neutro-acento: #161E19;
-  --neutro-borde-campo: #7D897F;
+  color-scheme: light dark;
 
-  --estado-exito: #1E6636;
-  --estado-aviso: #8A4F08;
-  --estado-error: #A42C28;
-  --estado-error-hover: #8C221E;
-  --estado-informacion: #245AA5;
+  // Primitivos
+  --verde-primario: #{light-dark(#1C5E3A, #86C99F)};
+  --verde-tinte-hover: #{light-dark(#E4F1E8, #293E31)};
+  --neutro-superficie: #{light-dark(#E8E8E0, #161E19)};
+  --neutro-acento: #{light-dark(#161E19, #FFFFFF)};
+  --neutro-borde-campo: #{light-dark(#7D897F, #6F7D73)};
+
+  --estado-exito: #{light-dark(#1E6636, #82D39A)};
+  --estado-aviso: #{light-dark(#8A4F08, #F5C466)};
+  --estado-error: #{light-dark(#A42C28, #F0A29E)};
+  --estado-error-hover: #{light-dark(#8C221E, #F9B8B1)};
+  --estado-informacion: #{light-dark(#245AA5, #91B9F0)};
+
+  // Sombras de foco y error (con alpha por modo de color)
+  --color-sombra-foco: #{light-dark(rgba(28, 94, 58, 0.25), rgba(134, 201, 159, 0.25))};
+  --color-sombra-error: #{light-dark(rgba(164, 44, 40, 0.25), rgba(240, 162, 158, 0.25))};
+
+  // Superficie elevada (tarjetas, fichas, modales)
+  --color-tarjeta: #{light-dark(#FFFFFF, #1F2A23)};
 
   // Semánticos
-  --color-primario: var(--verde-primario);
-  --color-primario-tinte-hover: var(--verde-tinte-hover);
-  --color-acento: var(--neutro-acento);
-  --color-superficie: var(--neutro-superficie);
-  --color-borde-campo: var(--neutro-borde-campo);
+  --color-primario: #{light-dark(#1C5E3A, #86C99F)};
+  --color-primario-tinte-hover: #{light-dark(#E4F1E8, #293E31)};
+  --color-acento: #{light-dark(#161E19, #FFFFFF)};
+  --color-superficie: #{light-dark(#E8E8E0, #161E19)};
+  --color-borde-campo: #{light-dark(#7D897F, #6F7D73)};
 
-  --color-estado-exito: var(--estado-exito);
-  --color-estado-aviso: var(--estado-aviso);
-  --color-estado-error: var(--estado-error);
-  --color-estado-error-hover: var(--estado-error-hover);
-  --color-estado-informacion: var(--estado-informacion);
-}
-
-// Primitivos en Modo Oscuro
-@media (prefers-color-scheme: dark) {
-  :root {
-    --verde-primario: #86C99F;
-    --verde-tinte-hover: #293E31;
-    --neutro-superficie: #161E19;
-    --neutro-acento: #FFFFFF;
-    --neutro-borde-campo: #6F7D73;
-
-    --estado-exito: #82D39A;
-    --estado-aviso: #F5C466;
-    --estado-error: #F0A29E;
-    --estado-error-hover: #F9B8B1;
-    --estado-informacion: #91B9F0;
-  }
+  --color-estado-exito: #{light-dark(#1E6636, #82D39A)};
+  --color-estado-aviso: #{light-dark(#8A4F08, #F5C466)};
+  --color-estado-error: #{light-dark(#A42C28, #F0A29E)};
+  --color-estado-error-hover: #{light-dark(#8C221E, #F9B8B1)};
+  --color-estado-informacion: #{light-dark(#245AA5, #91B9F0)};
 }
