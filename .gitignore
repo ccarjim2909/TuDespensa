@@ -1,3 +1,6 @@
 # Archivos auxiliares de compilación Sass
 *.map
 .sass-cache/
+
+# Dependencias
+node_modules/

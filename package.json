@@ -1,0 +1,22 @@
+{
+  "name": "tudespensa",
+  "version": "1.0.0",
+  "description": "Proyecto de diseño de interfaces",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ccarjim2909/TuDespensa.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ccarjim2909/TuDespensa/issues"
+  },
+  "homepage": "https://github.com/ccarjim2909/TuDespensa#readme",
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}

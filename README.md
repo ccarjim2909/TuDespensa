@@ -1,6 +1,8 @@
 # TuDespensa
 Proyecto de diseño de interfaces
 
+🔗 **Aplicación publicada:** [TuDespensa en GitHub Pages](https://ccarjim2909.github.io/TuDespensa/)
+
 
 # Órbita 1
 
@@ -20,6 +22,13 @@ Proyecto de diseño de interfaces
   * [Prototipo Mobile (Oscuro)](https://www.figma.com/proto/195GvADRkNIFLydCVnL7qa/Proyecto-TuDespensa?node-id=751-1750&t=WkevuDWBiTp2hl1o-0&scaling=min-zoom&content-scaling=fixed&page-id=596%3A6&starting-point-node-id=751%3A1750&show-proto-sidebar=1)
   * [Prototipo Desktop (Claro)](https://www.figma.com/proto/195GvADRkNIFLydCVnL7qa/Proyecto-TuDespensa?node-id=665-303&t=WkevuDWBiTp2hl1o-0&scaling=min-zoom&content-scaling=fixed&page-id=596%3A6&starting-point-node-id=665%3A303&show-proto-sidebar=1)
   * [Prototipo Desktop (Oscuro)](https://www.figma.com/proto/195GvADRkNIFLydCVnL7qa/Proyecto-TuDespensa?node-id=751-2108&t=WkevuDWBiTp2hl1o-0&scaling=min-zoom&content-scaling=fixed&page-id=596%3A6&starting-point-node-id=751%3A2108&show-proto-sidebar=1)
+
+
+# Órbita 3
+
+* **Documentación de la Órbita 3:** [Ver ORBITA3.md](./ORBITA3.md)
+* **Muestrario de componentes:** [Ver componentes.html](./componentes.html)
+* **Registro de uso de IA:** [Ver CHANGELOG.md](./CHANGELOG.md)
 
 
 --------
